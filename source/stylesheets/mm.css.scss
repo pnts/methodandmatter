@@ -189,8 +189,8 @@ hr {
   }
   @include breakpoint(large) {
     h1 {
-      font-size: 3.5rem;
-      line-height: 5rem;
+      font-size: 5rem;
+      line-height: 6.5rem;
       max-width: 60rem;
     }
   }
@@ -1363,10 +1363,14 @@ p.teacher {
     h2 {
       margin-top: 0;
     }
+    h4 {
+      font-size: 1.3rem;
+      line-height: 2rem;
+    }
   }
   .issue-note p, .issue-note a {
-    font-size: 1.1rem;
-    line-height: 1.7rem;
+    font-size: 1.3rem;
+    line-height: 2.1rem;
   }
   .issue-note .permalink {
     display: inline-block;
