@@ -153,7 +153,7 @@ The `audio-label` paragraph is optional. Styled via `.audio-player` in `mm.css.s
 - `.mini` — the pattern for secondary sections like newsletter signups and small CTAs.
 - `.section-label` — uppercase category/section labels.
 - `.mini-bio` — author bio block with floated image.
-- `.newsletter-lockup` and `.nav-lockup` — grouped headline + supporting copy blocks.
+- `.newsletter-lockup` and `.nav-lockup` — grouped headline + supporting copy blocks (`.nav-lockup` is the homepage-only "Where to next?").
 - `.collection` + `<ul>/<li>` — the footer link group pattern. Already fully styled.
 
 ## Code Change Guidelines

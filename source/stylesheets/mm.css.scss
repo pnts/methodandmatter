@@ -125,16 +125,15 @@ hr {
   font-family: "RomieMedium";
 }
 
-.coaching .coaching a,
+.executive-coaching .leaders a,
+.team-coaching .teams a,
 .about .about a,
 .writing .writing a,
 .research .research a,
-.leader-as-coach .courses a,
 .newsletters .newsletter a,
-.courses .courses a,
-.leadership-fluency .courses a,
-.deep-rest .courses a,
-.words-make-worlds .blog a {
+/* Updated by Claude Code - 2026-12-19: removed .courses selectors (courses no longer in top nav) */
+.words-make-worlds .blog a,
+ {
   text-decoration-color: $link-accent-color;
 }
 
@@ -168,7 +167,8 @@ hr {
   }
 }
 
-.index .hero, .coaching .hero {
+/* Updated by Claude Code - 2026-12-19: removed unused .coaching .hero (Offerings page retired) */
+.index .hero {
   h1 {
     font-size: 4rem;
     line-height: 6rem;
@@ -193,23 +193,6 @@ hr {
       line-height: 6.5rem;
       max-width: 60rem;
     }
-  }
-}
-
-.coaching .hero {
-  h1 {
-    line-height: 5rem;
-    margin-bottom: 3rem;
-  }
-
-  @include breakpoint(large) {
-    h1 {
-      line-height: 7.4rem;
-      margin-bottom: 4rem;
-    }
-  }
-  h2 {
-    margin-bottom: 3rem;
   }
 }
 
@@ -297,6 +280,7 @@ hr {
   border-radius: 1rem;
 }
 
+/* Updated by Claude Code - 2026-12-19: "Where to next?" now used on the homepage only */
 .nav-lockup {
   h4 {
     font-size: 1.3rem;
@@ -719,6 +703,17 @@ input[type=submit] {
       width: 75%;
     }
   }
+}
+
+//////
+//////
+////// Individual page treatments
+//////
+//////
+
+.who ul.no-padding {
+  margin-top: 1.5rem;
+  padding-left: 0;
 }
 
 
@@ -1690,31 +1685,6 @@ input#bd-email {
   text-align: right;
 }
 
-/* .fox {
-  @include breakpoint(large) {
-    margin-top: -13rem;
-  }
-  margin-bottom: -7rem;
-  img {
-    display: block;
-    width: 20rem;
-  }
-}
-
-.index .fox img {
-  margin-left: auto;
-  width: 25rem;
-  @include breakpoint(large) {
-    margin-top: -19rem;
-  }
-}
-
-.who .fox {
-  @include breakpoint(large) {
-    margin-top: -17rem;
-  }
-  margin-bottom: -5rem;
-} */
 
 // Essay Category Filtering Styles
 // Added by Claude
