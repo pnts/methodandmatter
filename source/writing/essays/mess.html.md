@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: Organizational systems are complex, always changing, and totally messy. Learning to embrace this will bring ease and creativity to your leadership practice
 keywords: leadership, organizations
 image: "og/og-words-make-worlds.png"
@@ -9,6 +10,10 @@ tags: leadership
 
 date: April 3rd, 2026
 published: true
+subtitle: "Organizational systems are complex, always changing, and totally messy. Learning to embrace this will bring ease and creativity to your leadership practice" # Added by Claude Code - 2026-12-21: from description
+category: Leadership # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 If you work in an organization that’s been around for a while, you’ve probably noticed the tension between innovation and stability. Sometimes this shows up as office politics, other times as a sense of misalignment or confusion about where the company is headed, or just a general sense of exhaustion.

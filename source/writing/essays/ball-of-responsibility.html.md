@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: Why do so many leaders leave 1:1s feeling exhausted? Often it’s because they’re holding all the conversational
   weight—and creating dependency in the process.
 keywords: one on ones, management, responsibility
@@ -10,6 +11,10 @@ tags: leadership
 
 date: November 14th, 2025
 published: true
+subtitle: "Why do so many leaders leave 1:1s feeling exhausted? Often it’s because they’re holding all the conversational weight—and creating dependency in the process." # Added by Claude Code - 2026-12-21: from description
+category: Leader as Coach # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 A lot of leaders I work with report feeling tired after their 1:1s.

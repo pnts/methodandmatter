@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: Is it okay to be green—present, rested, responsive—when the world is on fire? Not only is it okay, it’s exactly how
    caring leaders can show up without burning out.
 keywords: emotional regulation, polyvagal, restorative, embodied self awareness, emotions, leadership
@@ -10,6 +11,10 @@ tags: leadership
 
 date: October 31st, 2025
 published: true
+subtitle: "Is it okay to be green—present, rested, responsive—when the world is on fire? Not only is it okay, it’s exactly how caring leaders can show up without burning out." # Added by Claude Code - 2026-12-21: from description
+category: Leadership # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 There is a simple check-in I like to use when I’m facilitating groups and coaching teams. Some of you may know it—it’s referred to as the Traffic Light Check-in. I picked the practice up from a [Reboot](https://reboot.io) Circle I was in many years ago, and they in turn learned it from one of their former colleagues. Beyond that, I am unsure of its origin.

@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: Life grabs at us constantly—conflicts, news, criticism, uncertainty. Centering helps us see these grabs coming and
   choose how we respond instead of just reacting.
 keywords: centering, embodiment, executive presence
@@ -10,6 +11,10 @@ tags: leadership
 
 date: September 19th, 2025
 published: true
+subtitle: "Life grabs at us constantly—conflicts, news, criticism, uncertainty. Centering helps us see these grabs coming and choose how we respond instead of just reacting." # Added by Claude Code - 2026-12-21: from description
+category: Living # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 Picture a time when someone physically grabbed you. Not necessarily in a threatening way, though these types of grabs happen too. Maybe a friend pulled you back from walking into a busy street or a colleague was trying get your attention as you walked by at a conference.  

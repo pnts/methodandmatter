@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: Old certainties are crumbling and no one really has the answers. Finding our way through this requires both deeply personal work as well as attunement to the collective.
 keywords: leadership, organizations, futures
 image: "og/og-words-make-worlds.png"
@@ -9,6 +10,10 @@ tags: leadership
 
 date: March 19th, 2026
 published: true
+subtitle: "Old certainties are crumbling and no one really has the answers. Finding our way through this requires both deeply personal work as well as attunement to the collective." # Added by Claude Code - 2026-12-21: from description
+category: Leadership # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 I talk a lot in this here newsletter about leading teams and organizations, but today I want to step into a different conversation—one about leadership in uncertain times—and explore what is being asked of us as old worlds fall away and new ones emerge.

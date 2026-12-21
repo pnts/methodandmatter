@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: The world is changing quickly, and it is easy to feel overwhelmed. To navigate this with intention, be sure to create time for breaks to come back to yourself and what matters most.
 keywords: leadership, change
 image: "og/og-words-make-worlds.png"
@@ -9,6 +10,10 @@ tags: leadership
 
 date: January 9th, 2026
 published: true
+subtitle: "The world is changing quickly, and it is easy to feel overwhelmed. To navigate this with intention, be sure to create time for breaks to come back to yourself and what matters most." # Added by Claude Code - 2026-12-21: from description
+category: Living # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 I wrote the first draft of this essay before the boondoggle in Venezuela started, when I thought we might all be returning to work feeling at least a _little more_ restored, maybe a _slightly increased capacity_ to take on what 2026 has to offer (I’m using a lot of hedging language here because, you know, *waves arms around wildly*).
 

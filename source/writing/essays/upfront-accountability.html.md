@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: You’ll never have to hold anyone accountable again.
 keywords: leadership, accountability
 image: "og/og-words-make-worlds.png"
@@ -9,6 +10,10 @@ tags: accountability, management
 
 date: June 26th, 2026
 published: true
+subtitle: "You’ll never have to hold anyone accountable again." # Added by Claude Code - 2026-12-21: from description
+category: Leadership # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 Accountability. The word gets thrown around a lot. One of those vague yet evergreen leadership topics, like strategy, influence, and communication.

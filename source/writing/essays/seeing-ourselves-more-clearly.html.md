@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: The stories we hold about how others see us can be totally skewed. How do we get back to a clearer sense of how
   we’re actually perceived?
 keywords: leadership, perception
@@ -10,6 +11,10 @@ tags: leadership
 
 date: December 12th, 2025
 published: true
+subtitle: "The stories we hold about how others see us can be totally skewed. How do we get back to a clearer sense of how we’re actually perceived?" # Added by Claude Code - 2026-12-21: from description
+category: Feedback # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 Someone recently wrote with a question that felt important to share more broadly:

@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: When you step into a leadership role, you’re actually stepping into four distinct roles—leader, director, manager, and coach. Understanding each one can clarify where to focus your energy.
 keywords: "leader vs manager, leader as coach, what is leadership"
 image: "og/og-words-make-worlds.png"
@@ -9,6 +10,10 @@ tags: leadership, management, coaching
 
 date: September 5th, 2025
 published: true
+subtitle: "When you step into a leadership role, you’re actually stepping into four distinct roles—leader, director, manager, and coach. Understanding each one can clarify where to focus your energy." # Added by Claude Code - 2026-12-21: from description
+category: Leadership # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 Unbundling is a business strategy that seeks to take things apart with the purpose of creating a more functional or competitive business. GE, under Jack Welch, spun off or sold underperforming business units in order to focus on the most profitable divisions, Craigslist unbundled classified ad revenue from traditional newspapers, and the shift to digital distribution unbundled songs from an album in the form of MP3s.  

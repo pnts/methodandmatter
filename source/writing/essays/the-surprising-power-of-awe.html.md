@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: Awe is the only emotion that can short-circuit overwhelm and drop us directly into a restorative state. No
   meditation required, just 15 minutes and a willingness to see things with fresh eyes.
 keywords: awe, embodied self-awareness, leadership
@@ -10,6 +11,10 @@ tags: leadership
 
 date: October 2nd, 2025
 published: true
+subtitle: "Awe is the only emotion that can short-circuit overwhelm and drop us directly into a restorative state. No meditation required, just 15 minutes and a willingness to see things with fresh eyes." # Added by Claude Code - 2026-12-21: from description
+category: Living # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 I must have been around 10 or 11 years old the winter I realized how vast the universe was.

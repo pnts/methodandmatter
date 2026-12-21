@@ -1,4 +1,5 @@
 ---
+label: Essay # Added by Claude Code - 2026-12-21: moved from the blog to essays
 description: Expectations live in your head. Until you share them out loud, get agreement, and write them down, you’re setting
   yourself up for disappointment.
 keywords: expectations, agreements, team communication, leadership
@@ -10,6 +11,10 @@ tags: leadership
 
 date: October 16th, 2025
 published: true
+subtitle: "Expectations live in your head. Until you share them out loud, get agreement, and write them down, you’re setting yourself up for disappointment." # Added by Claude Code - 2026-12-21: from description
+category: Leadership # Added by Claude Code - 2026-12-21
+original: Words Make Worlds # Added by Claude Code - 2026-12-21
+olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 ---
 
 One of the biggest challenges of leadership is shared knowledge.

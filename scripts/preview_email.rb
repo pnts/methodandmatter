@@ -30,6 +30,8 @@ require 'premailer'
 
 ARTICLES_DIR  = File.join(__dir__, '../source/words-make-worlds')
 NOTES_DIR     = File.join(__dir__, '../source/words-make-worlds/notes')
+# Added by Claude Code - 2026-12-21: past issues that moved to essays still count when finding the previous issue
+ESSAYS_DIR    = File.join(__dir__, '../source/writing/essays')
 TEMPLATE_PATH = File.join(__dir__, '../source/layouts/wmw-email.erb')
 SCSS_PATH     = File.join(__dir__, '../source/stylesheets/email-wmw.scss')
 OUTPUT_FILE   = File.join(__dir__, '../source/email_preview.html')
@@ -168,7 +170,12 @@ def build_email(filepath, all_article_files, send_mode: false)
   content = post_process_html(content)
   content = rewrite_image_srcs(content, send_mode: send_mode)
 
-  prev_date    = previous_issue_date(filepath, all_article_files)
+  # Updated by Claude Code - 2026-12-21: include issues that now live in essays
+  moved_issue_files = Dir.glob(File.join(ESSAYS_DIR, '*.html.md')).select { |f|
+    d, _ = parse_frontmatter(File.read(f))
+    d['issue'] && d['published'] != false
+  }
+  prev_date    = previous_issue_date(filepath, all_article_files + moved_issue_files)
   recent_notes = notes_since(prev_date)
 
   circle_image_url = send_mode \
