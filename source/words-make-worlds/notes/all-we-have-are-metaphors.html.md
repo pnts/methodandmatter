@@ -8,7 +8,7 @@ image: "og/og-words-make-worlds.png"
 
 I do not know what the future of AI holds, how strange things will get, what nuances of understanding and perceiving we will uncover. I realize what I feel most uncomfortable with is not that one day machines might be conscious, but that the folks pushing for an AGI ASAP future value thinking machines over human life. That, and the fact that the thinking machines are in the image and control of a select few who do not seem that interested in what the rest of us happen to want for our futures. 
 
-I realized this while reading a piece by Michael Levin in Noema magazine, “[Living Things Are Not Machines (Also, They Totally Are)](https://www.noemamag.com/living-things-are-not-machines-also-they-totally-are/).” Always provocative and often persuasive, what stood out for me in this article was claim that all we have are metaphors, that they are the mechanism through which we think about and understand the world (given that this blog is called “Words Make Worlds,” you would be correct in assuming that I agree).
+I realized this while reading a piece by Michael Levin in Noema magazine, “[Living Things Are Not Machines (Also, They Totally Are)](https://www.noemamag.com/living-things-are-not-machines-also-they-totally-are/).” Always provocative and often persuasive, what stood out for me in this article was claim that all we have are metaphors, that they are the mechanism through which we think about and understand the world.
 
 > Let’s also abandon the view that there are metaphorical turns of phrases and then there are real scientific explanations. All we have are metaphors, some better than others, to help us get to the next, more empirically interesting and generative metaphor.
 

@@ -1243,19 +1243,15 @@ p.teacher {
 .words-make-worlds .short .notes {
   h1 {
     font-size: 3rem;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
+    margin-top: 3rem; /* Updated by Claude Code - 2026-12-21: was 1rem; keeps the space the removed note label used to provide */
+    margin-bottom: 3rem;
     line-height: 3rem;
   }
   .date {
     display: inline-block;
     margin-bottom: 1rem;
   }
-  .wmw {
-    display: inline-block;
-    margin-top: 3rem;
-    margin-bottom: 2rem;
-  }
+  /* Removed .wmw (note label link removed) - Claude Code - 2026-12-21 */
 }
 
 .words-make-worlds .notes {
@@ -1333,10 +1329,9 @@ p.teacher {
 }
 
 .welcome .wmw-logo {
-  margin-top: 2rem;
-  @include breakpoint(large) {
-    margin-left: 3rem;
-  }
+  display: block;
+  margin: 2rem auto;
+  width: 25rem;
 }
 
 .words-make-worlds .notes blockquote {
@@ -1363,13 +1358,10 @@ p.teacher {
       line-height: 2rem;
     }
   }
-  .issue-note p, .issue-note a {
+  /* Updated by Claude Code - 2026-12-21: scoped to body text so note titles keep the h3 size; permalink rule removed (titles replace it) */
+  .issue-note p, .issue-note p a {
     font-size: 1.3rem;
     line-height: 2.1rem;
-  }
-  .issue-note .permalink {
-    display: inline-block;
-    margin-bottom: 1.5rem;
   }
 }
 
@@ -1883,51 +1875,7 @@ input#bd-email {
   margin-top: 1rem;
 }
 
-.recent-issues {
-  h3 {
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-  }
-  ~ .mini {
-    margin-bottom: 1rem;
-    .subheading {
-      margin-bottom: 1rem;
-      margin-top: 3rem;
-    }
-  }
-  ul {
-    //margin-bottom: 2.5rem;
-    //border-top: 1px dashed #CCC;
-    //padding-top: .5rem;
-    margin-left: 0rem;
-
-    li::marker {
-      font-size: 1.2rem;
-      line-height: .5rem;
-    }
-    li {
-      margin-bottom: .5rem;
-      border-bottom: 1px dashed #CCC;
-      padding: .7rem 2rem 1.7rem 0;
-      //margin-left: 1.5rem;
-      //list-style-type: "§";
-      h3 {
-        margin-bottom: .25rem;
-        font-size: 1.2rem;
-        margin-top: 0;
-        //font-weight: $font-weight-medium;
-      }
-      p {
-        margin: 0;
-        line-height: 1.6rem;
-        color: $medium-gray;
-      }
-      p {
-        font-size: 1.2rem;
-      }
-    }
-  }
-}
+/* Removed .recent-issues styles (partial _wmw_recent.erb deleted) - Claude Code - 2026-12-21 */
 
 .subheading {
   display: block;

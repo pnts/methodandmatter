@@ -128,7 +128,7 @@ layout: content
         <% if wmw_articles[0] %>
           <% wmw_is_article = wmw_articles[0].data.respond_to?(:issue) && wmw_articles[0].data.issue %>
           <a href="<%= wmw_articles[0].url %>" class="card card--wmw <%= wmw_is_article ? 'card--primary' : 'card--note' %>">
-            <span class="card-label"><%= wmw_is_article ? 'Words Make Worlds' : 'Note' %></span>
+            <span class="card-label"><%= wmw_is_article ? 'Words Make Worlds' : 'Blog' %></span> <%# Updated by Claude Code - 2026-12-21: note cards labeled "Blog" %>
             <% if wmw_is_article %>
               <span class="card-issue">№&nbsp;<%= wmw_articles[0].data.issue %></span>
               <h3 class="card-title" style="font-size: <%= card_title_size.(wmw_articles[0].title, :article) %>"><%= wmw_articles[0].title %></h3>
@@ -163,7 +163,7 @@ layout: content
         <% wmw_articles[1..2].compact.each do |article| %>
           <% is_article = article.data.respond_to?(:issue) && article.data.issue %>
           <a href="<%= article.url %>" class="card card--wmw card--secondary<%= ' card--note' unless is_article %>">
-            <span class="card-label"><%= is_article ? 'Words Make Worlds' : 'Note' %></span>
+            <span class="card-label"><%= is_article ? 'Words Make Worlds' : 'Blog' %></span> <%# Updated by Claude Code - 2026-12-21: note cards labeled "Blog" %>
             <% if is_article %>
               <span class="card-issue">№&nbsp;<%= article.data.issue %></span>
             <% end %>
