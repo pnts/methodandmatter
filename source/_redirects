@@ -54,3 +54,11 @@
 # Feeds merged into one site-wide feed — Added by Claude Code - 2026-12-22
 /words-make-worlds/feed.xml /feed.xml 301
 /the-becoming/feed.xml /feed.xml 301
+
+# Blog notes moved out of the notes/ folder — Added by Claude Code - 2026-12-22
+/words-make-worlds/notes-all-we-have-are-metaphors /words-make-worlds/all-we-have-are-metaphors 301
+/words-make-worlds/notes-large-listening-medium /words-make-worlds/large-listening-medium 301
+/words-make-worlds/notes-llms-are-not-conscious /words-make-worlds/llms-are-not-conscious 301
+/words-make-worlds/notes-new-guide-yoga-nidra /words-make-worlds/new-guide-yoga-nidra 301
+/words-make-worlds/notes-stop-helping /words-make-worlds/stop-helping 301
+/words-make-worlds/notes-what-to-ignore /words-make-worlds/what-to-ignore 301

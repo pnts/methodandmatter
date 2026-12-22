@@ -29,7 +29,7 @@ require 'premailer'
 # ─── Config ──────────────────────────────────────────────────────────────────
 
 ARTICLES_DIR  = File.join(__dir__, '../source/words-make-worlds')
-NOTES_DIR     = File.join(__dir__, '../source/words-make-worlds/notes')
+# Removed NOTES_DIR - Claude Code - 2026-12-22: notes now live in ARTICLES_DIR alongside issues
 # Added by Claude Code - 2026-12-21: past issues that moved to essays still count when finding the previous issue
 ESSAYS_DIR    = File.join(__dir__, '../source/writing/essays')
 TEMPLATE_PATH = File.join(__dir__, '../source/layouts/wmw-email.erb')
@@ -117,10 +117,10 @@ def web_url_for_article(filepath)
   "#{BASE_URL}/words-make-worlds/#{slug}/"
 end
 
+# Updated by Claude Code - 2026-12-22: notes moved out of notes/, so no "notes-" prefix
 def web_url_for_note(filepath)
-  # Middleman's blog extension concatenates the subdirectory name with the slug
   slug = File.basename(filepath, '.html.md')
-  "#{BASE_URL}/words-make-worlds/notes-#{slug}/"
+  "#{BASE_URL}/words-make-worlds/#{slug}/"
 end
 
 # ─── Notes since last issue ──────────────────────────────────────────────────
@@ -146,8 +146,10 @@ end
 def notes_since(cutoff_date)
   return [] unless cutoff_date
 
-  Dir.glob(File.join(NOTES_DIR, '*.html.md')).filter_map do |f|
+  # Updated by Claude Code - 2026-12-22: every blog entry without an issue number counts (notes and, later, other post types)
+  Dir.glob(File.join(ARTICLES_DIR, '*.html.md')).filter_map do |f|
     data, _ = parse_frontmatter(File.read(f))
+    next if data['issue']
     next if data['published'] == false
     note_date = parse_date(data['date'])
     next unless note_date && note_date > cutoff_date
