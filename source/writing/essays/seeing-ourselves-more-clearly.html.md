@@ -11,7 +11,7 @@ tags: leadership
 
 date: December 12th, 2025
 published: true
-subtitle: "The stories we hold about how others see us can be totally skewed. How do we get back to a clearer sense of how we’re actually perceived?" # Added by Claude Code - 2026-12-21: from description
+subtitle: "Escaping the hall of mirrors."
 category: Feedback # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21

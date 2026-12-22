@@ -10,7 +10,7 @@ tags: leadership
 
 date: March 19th, 2026
 published: true
-subtitle: "The leadership required today is both deeply personal as well as collective."
+subtitle: "The leadership we need today is both personal and collective."
 category: Leadership # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21

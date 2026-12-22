@@ -11,7 +11,7 @@ tags: leadership
 
 date: September 19th, 2025
 published: true
-subtitle: "Life grabs at us constantly—conflicts, news, criticism, uncertainty. Centering helps us see these grabs coming and choose how we respond instead of just reacting." # Added by Claude Code - 2026-12-21: from description
+subtitle: "Choosing your response instead of being victim to automatic reactions." 
 category: Living # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21

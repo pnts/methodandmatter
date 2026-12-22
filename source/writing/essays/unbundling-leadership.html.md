@@ -10,7 +10,7 @@ tags: leadership, management, coaching
 
 date: September 5th, 2025
 published: true
-subtitle: "When you step into a leadership role, you’re actually stepping into four distinct roles—leader, director, manager, and coach. Understanding each one can clarify where to focus your energy." # Added by Claude Code - 2026-12-21: from description
+subtitle: "When you step into a leadership role, you’re actually stepping into four distinct roles—leader, director, manager, and coach. Understanding each one can clarify where to focus your energy."
 category: Leadership # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21

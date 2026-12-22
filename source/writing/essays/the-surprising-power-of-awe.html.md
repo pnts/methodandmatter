@@ -11,7 +11,7 @@ tags: leadership
 
 date: October 2nd, 2025
 published: true
-subtitle: "Awe is the only emotion that can short-circuit overwhelm and drop us directly into restorative states." #
+subtitle: "Awe is the only emotion that can short-circuit overwhelm and drop us directly into a restorative state." 
 category: Living # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21

@@ -10,7 +10,7 @@ tags: accountability, management
 
 date: June 26th, 2026
 published: true
-subtitle: "You’ll never have to hold anyone accountable again." 
+subtitle: "You’ll never have to hold anyone accountable again."
 category: Leadership # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21

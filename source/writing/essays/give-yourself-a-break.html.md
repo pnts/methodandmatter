@@ -10,7 +10,7 @@ tags: leadership
 
 date: January 9th, 2026
 published: true
-subtitle: "The world is changing quickly, and it is easy to feel overwhelmed. To navigate this with intention, be sure to create time for breaks to come back to yourself and what matters most." # Added by Claude Code - 2026-12-21: from description
+subtitle: "On the importance of creating time for breaks so you can stay connected to what matters most." 
 category: Living # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
