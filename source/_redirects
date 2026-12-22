@@ -50,3 +50,7 @@
 /words-make-worlds/the-surprising-power-of-awe /writing/essays/the-surprising-power-of-awe 301
 /words-make-worlds/unbundling-leadership /writing/essays/unbundling-leadership 301
 /words-make-worlds/upfront-accountability /writing/essays/upfront-accountability 301
+
+# Feeds merged into one site-wide feed — Added by Claude Code - 2026-12-22
+/words-make-worlds/feed.xml /feed.xml 301
+/the-becoming/feed.xml /feed.xml 301
