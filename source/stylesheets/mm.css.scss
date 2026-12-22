@@ -147,9 +147,7 @@ hr {
       p {
         max-width: 42rem;
       }
-      h1, h2, p {
-        background: transparentize(#FCFCFC, .4);
-      }
+      /* Updated by Claude Code - 2026-12-22: removed the faint background on hero h1/h2/p (left over from heroes with images) */
     }
   }
   h1 {
@@ -602,9 +600,9 @@ input[type=submit] {
 .mini-bio, .index .e-book {
   img {
     @include breakpoint(large) {
-      float: left;
+      float: right;
       margin-right: 2rem;
-      width: 15rem;
+      width: 10rem;
     }
     border-radius: 5rem;
   }
@@ -639,10 +637,7 @@ input[type=submit] {
 }
 
 .e-book {
-  p {
-    padding-top: 0 !important;
-    margin-bottom: 0;
-  }
+
   span {
     margin-bottom: 2rem;
   }
@@ -650,6 +645,10 @@ input[type=submit] {
     border: 1px solid #EEE;
     border-radius: 0 !important;
     margin-bottom: 2.5rem;
+    @include breakpoint(large) {
+      float: left;
+      margin-right: 2rem;
+    }
   }
   .subheading {
     margin-bottom: 1.5rem;
@@ -658,11 +657,20 @@ input[type=submit] {
 }
 
 .writing .e-book {
-  width: 25rem;
+  //width: 25rem;
   img {
     padding-right: 0 !important;
-    margin-top: 2rem;
-    margin-bottom: 0;
+    margin: 2rem auto 0 auto;
+    width: 20rem;
+  }
+  /* Updated by Claude Code - 2026-12-22: on desktop, image left with space before the text; image and text start level with the col-1 heading */
+  @include breakpoint(large) {
+    img {
+      margin: 1.25rem 2.5rem 1rem 0;
+    }
+    p:first-of-type {
+      margin-top: 0.75rem;
+    }
   }
   ~ .box-2 {
     h2 {
@@ -748,6 +756,119 @@ input[type=submit] {
     font-size: 1.4rem;
     //margin-bottom: -1rem;
     margin-top: 1rem;
+  }
+}
+
+/* Selected essays and guide cards on Resources - Added by Claude Code - 2026-12-21, updated 2026-12-22 */
+.writing .selected {
+  margin-top: 2rem;
+
+  ul {
+    margin-top: 2rem;
+  }
+
+  li {
+    margin: 0;
+  }
+
+  a,
+  a:visited {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+  }
+
+  .selected-label {
+    font-size: $font-size-x-small;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .selected-guides li + li {
+    margin-top: 0.75rem;
+  }
+
+  .selected-guide,
+  .selected-guide:visited {
+    position: relative;
+    justify-content: flex-end;
+    min-height: 18rem;
+    padding: 1.75rem;
+    border-radius: 0.75rem;
+    overflow: hidden;
+    background-color: $dark-gray;
+    background-size: cover;
+    background-position: center;
+    color: $white;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0) 70%);
+    }
+
+    /* Updated by Claude Code - 2026-12-21: stay white on hover (site-wide a:hover is pink !important); fade like the homepage cards */
+    &:hover {
+      color: $white !important;
+      opacity: 0.8;
+    }
+
+    span {
+      position: relative;
+    }
+
+    .selected-title {
+      font-family: RomieRegular, $font-heading-serif;
+      font-size: $font-size-large;
+      line-height: 1.1;
+      margin-top: 0.5rem;
+    }
+
+    .selected-subtitle {
+      font-family: RomieItalic, $font-heading-serif;
+      font-size: 1.2rem;
+      line-height: 1.6rem;
+      margin-top: 0.5rem;
+    }
+  }
+
+  .selected-essays a {
+    padding: 1.4rem 0;
+    //border-bottom: 1px solid #D8D8D8;
+
+    .selected-label {
+      color: $medium-gray;
+    }
+
+    .selected-title {
+      font-family: RomieRegular, $font-heading-serif;
+      font-size: $font-size-large;
+      line-height: 2.4rem;
+      margin-top: 0.4rem;
+    }
+
+    .selected-subtitle {
+      font-size: 1.2rem;
+      line-height: 1.8rem;
+      color: $medium-gray;
+      margin-top: 0.4rem;
+    }
+  }
+
+  .col-2 {
+    margin-top: 2rem;
+  }
+
+  @include breakpoint(large) {
+    /* Updated by Claude Code - 2026-12-22: removed the guide-card stretch; guides now sit in their own section as a vertical list */
+    .col-2 {
+      margin-top: 0;
+    }
+
+    .selected-essays li:first-child a {
+      padding-top: 0;
+    }
   }
 }
 
@@ -1403,7 +1524,8 @@ p.teacher {
   background-size: cover !important;
 }
 
-.writing_essays,
+/* Updated by Claude Code - 2026-12-22: essay headline styles skip the essays list page (writing/essays) */
+.writing_essays:not(.writing_essays_index),
 .writing_notes,
 .writing_guides {
   h1 {
@@ -1452,6 +1574,7 @@ p.teacher {
   h2 {
     font-size: 1.5rem;
     margin-bottom: 3rem;
+    line-height: 2.3rem;
   }
   h6 {
     margin-top: 13rem;
@@ -1657,9 +1780,9 @@ input#bd-email {
 }
 
 .writing .lf h2 {
-  font-family: "RomieRegular";
-  font-size: 2.5rem;
-  line-height: 3.5rem;
+//  font-family: "RomieRegular";
+//  font-size: 2.5rem;
+  line-height: 2.8rem;
 }
 
 .welcome-to-coaching .col-2 a {

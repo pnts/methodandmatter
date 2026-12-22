@@ -11,10 +11,11 @@ tags: leadership
 
 date: October 31st, 2025
 published: true
-subtitle: "Is it okay to be green—present, rested, responsive—when the world is on fire? Not only is it okay, it’s exactly how caring leaders can show up without burning out." # Added by Claude Code - 2026-12-21: from description
+subtitle: "The world faces an unprecedented number of challenges, but that doesn’t mean we have to lose our joy."
 category: Leadership # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
+selected: 3 # Added by Claude Code - 2026-12-21: shown in Selected at the top of Resources (stand-in for essays)
 ---
 
 There is a simple check-in I like to use when I’m facilitating groups and coaching teams. Some of you may know it—it’s referred to as the Traffic Light Check-in. I picked the practice up from a [Reboot](https://reboot.io) Circle I was in many years ago, and they in turn learned it from one of their former colleagues. Beyond that, I am unsure of its origin.
@@ -44,7 +45,7 @@ They picked up the color language immediately and pointed to a challenge inheren
 
 As the conversation unfolded, something even more fundamental came to light. Many of these kind and capable people held a core belief that is not okay to be green in a world that is on fire (both literally and metaphorically for this Los Angeles based team).
 
-I will note that when I teach the traffic light check-in, I describe green as being present and able to tend to what is needed in the moment. I never describe it as being happy or carefree, though they can sometimes be part of being green. But they aren’t all that can happen. 
+I will note that when I teach the traffic light check-in, I describe green as being present and able to tend to what is needed in the moment. I never describe it as being happy or carefree, though they can sometimes be part of being green. But they aren’t all that can happen.
 
 ### What being green really means
 Being green means that we have the capacity to be with whatever is showing up without getting so activated we can’t respond.  It doesn’t necessarily mean we are in a great mood, but that we have the presence and capacity to fully feel the feels.
@@ -62,14 +63,14 @@ The basic idea (and I am over simplifying for the sake of brevity) behind ESA is
 
 In this model, green is a restorative state in which we are able to fully embrace any felt experience—pleasure or pain, happiness or grief—that arises in the present moment without judgmental or censoring thoughts. This state involves complete presence with whatever we’re feeling, sustained long enough to create a lasting sense of relief, deeper breathing, or spreading warmth and relaxation.
 
-Yellow is a modulated state where we have the capacity to alternate between focused activity and brief moments of reconnecting with our felt experience. In this state, we can stay engaged with tasks and challenges while maintaining enough body awareness to know when we need to pause, breathe, or tend to what our body is telling us. 
+Yellow is a modulated state where we have the capacity to alternate between focused activity and brief moments of reconnecting with our felt experience. In this state, we can stay engaged with tasks and challenges while maintaining enough body awareness to know when we need to pause, breathe, or tend to what our body is telling us.
 
 Red means we feel stuck and cannot modulate our felt experience, thoughts, or nervous system activation. There’s no space to breathe, no rest, no relief. We feel trapped in painful emotions, ruminative thoughts, or overwhelming sensations without the ability to shift or find perspective.
 
 ### On sadness and joy
 Let’s run through red, yellow, and green for sadness and joy, to get a sense of how this works.
 
-**Red sadness:** In red states, it is common for feelings to be suppressed. Sadness often comes with the physiological counterpart of crying, which has a number of health benefits. When people suppress crying, the sadness is internalized and can fuel ongoing rumination about negative experiences, which leads to feelings of exhaustion and burnout. When crying does happen in a red state, it is the sympathetic nervous system that stays activated so the tears don’t have the soothing effect they would if sadness was experienced in a yellow or green state. 
+**Red sadness:** In red states, it is common for feelings to be suppressed. Sadness often comes with the physiological counterpart of crying, which has a number of health benefits. When people suppress crying, the sadness is internalized and can fuel ongoing rumination about negative experiences, which leads to feelings of exhaustion and burnout. When crying does happen in a red state, it is the sympathetic nervous system that stays activated so the tears don’t have the soothing effect they would if sadness was experienced in a yellow or green state.
 
 **Yellow sadness:** Sadness in a yellow state frequently allows the tears to flow with the understanding that crying contains the possibility of alleviating some of the distress.
 
@@ -86,7 +87,7 @@ It is true that emotions generally take around 90 seconds to run their course. B
 
 I’ve spoken about my Kung Fu training in previous issues, and once again there are useful lessons that can be applied here. Being green is about being in a relaxed and open state of readiness, aware and responsive to whatever might happen.
 
-If I have my fist out in front of me and my arm tense waiting for a fight, I’m going to quickly exhaust myself. By the time a real threat shows up (if it ever does) I’ve wasted all my energy and will have a harder time engaging my opponent. 
+If I have my fist out in front of me and my arm tense waiting for a fight, I’m going to quickly exhaust myself. By the time a real threat shows up (if it ever does) I’ve wasted all my energy and will have a harder time engaging my opponent.
 
 Instead, I practice staying relaxed. If something shows up that needs attention, I am ready to respond with the right amount of energy and effort. I use timing and physics to keep myself safe and contain my opponent.
 

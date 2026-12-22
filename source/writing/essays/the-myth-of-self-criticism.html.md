@@ -10,10 +10,11 @@ tags: leadership
 
 date: February 7th, 2026
 published: true
-subtitle: "Destructive self-criticism isn’t the engine of success many leaders believe it to be. Explore how self-judgment creates downward spirals and how self-compassion offers a path to healthier, more grounded leadership." # Added by Claude Code - 2026-12-21: from description
+subtitle: "Self-criticism isn’t the engine of success many leaders believe it to be. Self-compassion offers a path to healthier, more grounded leadership." 
 category: Living # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
+selected: 2 # Added by Claude Code - 2026-12-21: shown in Selected at the top of Resources (stand-in for essays)
 ---
 
 I work with a lot of accomplished, caring, and successful leaders in my role as an executive coach. From the outside they seem confident, dedicated, and hard-working. On the inside, however, many are living with a loud and vicious inner critic that meticulously chronicles all the ways they come up short.
