@@ -46,7 +46,8 @@ layout: content
     <!-- Featured content grid — Added by Claude Code - 2026-06-06 -->
     <div class="featured-content">
       <%
-        wmw_articles   = blog("words-make-worlds").articles.select { |a| a.data.published != false }.first(3)
+        # Updated by Claude Code - 2026-12-22: quotes and images stay off the homepage cards
+        wmw_articles   = blog("words-make-worlds").articles.select { |a| a.data.published != false && !untitled_post?(a) }.first(3)
         essay_articles = blog("essays").articles.select { |a| a.data.published != false }.sample(2)
 
         guide_resources = sitemap.resources.select { |r|
@@ -131,9 +132,9 @@ layout: content
             <span class="card-label"><%= wmw_is_article ? 'Words Make Worlds' : 'Blog' %></span> <%# Updated by Claude Code - 2026-12-21: note cards labeled "Blog" %>
             <% if wmw_is_article %>
               <span class="card-issue">№&nbsp;<%= wmw_articles[0].data.issue %></span>
-              <h3 class="card-title" style="font-size: <%= card_title_size.(wmw_articles[0].title, :article) %>"><%= wmw_articles[0].title %></h3>
+              <h3 class="card-title" style="font-size: <%= card_title_size.(post_title(wmw_articles[0]), :article) %>"><%= post_title(wmw_articles[0]) %></h3>
             <% else %>
-              <h3 class="card-title" style="font-size: <%= card_title_size.(wmw_articles[0].title, :note) %>"><%= wmw_articles[0].title %></h3>
+              <h3 class="card-title" style="font-size: <%= card_title_size.(post_title(wmw_articles[0]), :note) %>"><%= post_title(wmw_articles[0]) %></h3>
             <% end %>
           </a>
         <% end %>
@@ -167,7 +168,7 @@ layout: content
             <% if is_article %>
               <span class="card-issue">№&nbsp;<%= article.data.issue %></span>
             <% end %>
-            <h3 class="card-title" style="font-size: <%= card_title_size.(article.title, :small) %>"><%= article.title %></h3>
+            <h3 class="card-title" style="font-size: <%= card_title_size.(post_title(article), :small) %>"><%= post_title(article) %></h3>
           </a>
         <% end %>
 

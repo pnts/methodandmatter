@@ -599,10 +599,11 @@ input[type=submit] {
 
 .mini-bio, .index .e-book {
   img {
+    /* Restored float: left and width: 15rem - Updated by Claude Code - 2026-12-22 */
     @include breakpoint(large) {
-      float: right;
+      float: left;
       margin-right: 2rem;
-      width: 10rem;
+      width: 15rem;
     }
     border-radius: 5rem;
   }
@@ -1318,6 +1319,12 @@ p.teacher {
     hyphens: auto;
     -webkit-hyphenate-character: "-";
   }
+  /* Added by Claude Code - 2026-12-22: words in quotes stay whole (no hyphenation) */
+  blockquote p {
+    -webkit-hyphens: manual;
+    -moz-hyphens: manual;
+    hyphens: manual;
+  }
   @include breakpoint(large) {
     width: 41.5rem;
   }
@@ -1483,6 +1490,210 @@ p.teacher {
   .issue-note p, .issue-note p a {
     font-size: 1.3rem;
     line-height: 2.1rem;
+  }
+}
+
+/* Blog post types: quote, image, reading - Added by Claude Code - 2026-12-22 */
+.words-make-worlds {
+  /* Quote: uses the site's usual blockquote treatment (gray italic, large gray mark); only the attribution line and short quotes are added here - Updated by Claude Code - 2026-12-22 */
+  .post-quote {
+    blockquote + p {
+      margin-top: 1rem;
+      color: $medium-gray;
+      font-size: 1.1rem;
+    }
+  }
+  .post-quote--short blockquote p {
+    font-size: 1.6rem;
+    line-height: 1.5;
+    @include breakpoint(large) {
+      font-size: $font-size-large;
+    }
+  }
+
+  /* Reading: each link with its site above and an optional note beneath; no bullets, no separators between items */
+  /* Updated by Claude Code - 2026-12-22: option M */
+  .post-reading {
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+      margin-top: 2rem;
+    }
+    ul li {
+      margin-left: 0;
+      margin-bottom: 0;
+      padding: 0 0 2rem 0;
+      border-bottom: none;
+      line-height: 1.5;
+    }
+    ul li:last-child {
+      padding-bottom: 0;
+    }
+    .reading-source {
+      display: block;
+      font-size: $font-size-small;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      line-height: 1.6rem;
+      color: $medium-gray;
+    }
+    li > a:first-of-type {
+      font-size: $font-size-quote;
+      line-height: 1.45;
+    }
+    .reading-note {
+      display: block;
+      margin-top: 0.5rem;
+      color: $medium-gray;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+  }
+
+  /* Image: full column width; the lines after it are the caption */
+  .post-image {
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-top: 1rem;
+    }
+    p + p {
+      color: $medium-gray;
+      font-size: $font-size-small;
+      line-height: 1.6;
+      margin-top: 0.75rem;
+    }
+  }
+
+  /* In the blog list, note body text is 1.3rem; quotes and captions keep their own sizes */
+  ul.issue-list {
+    .post-quote--short blockquote p {
+      font-size: 1.6rem;
+      line-height: 1.5;
+      @include breakpoint(large) {
+        font-size: $font-size-large;
+      }
+    }
+    .post-quote blockquote + p {
+      font-size: 1.1rem;
+    }
+    .post-reading li {
+      padding: 0 0 2rem 0;
+      border-bottom: none;
+    }
+    .post-reading li:last-child {
+      padding-bottom: 0;
+    }
+    .post-image p + p {
+      font-size: $font-size-small;
+      line-height: 1.6;
+    }
+  }
+
+  /* # permalink for untitled posts: hangs in the left column on desktop, sits under the post on phones */
+  .issue-untitled {
+    position: relative;
+  }
+  .post-permalink,
+  .post-permalink:visited {
+    display: inline-block;
+    margin-top: 0.75rem;
+    color: $pink;
+    text-decoration: none;
+    border-bottom: none;
+    @include breakpoint(large) {
+      position: absolute;
+      top: 2.25rem;
+      right: calc(100% + 1.5rem);
+      margin-top: 0;
+    }
+  }
+  /* Quote posts: sit clear of the large gray quote mark */
+  .post-quote .post-permalink {
+    @include breakpoint(large) {
+      right: calc(100% + 3.25rem);
+    }
+  }
+}
+
+/* Gallery page for quote and image posts: the post centered on the page, a wall-card label, the bio centered beneath - Added by Claude Code - 2026-12-22 */
+.words-make-worlds .post-gallery {
+  padding: 0 1.5rem;
+  @include breakpoint(large) {
+    padding: 0 $main-padding;
+  }
+
+  .post-gallery-inner {
+    padding: 3rem 0 2rem;
+    @include breakpoint(large) {
+      padding: 5rem 0 2rem;
+    }
+  }
+
+  /* Photos: centered, large, whole photo in view, no border; several photos stack */
+  .post-image {
+    p {
+      text-align: center;
+      color: $medium-gray;
+      font-size: $font-size-small;
+      line-height: 1.6;
+      margin: 1.25rem auto 0;
+      max-width: 41.5rem;
+    }
+    p:first-child {
+      margin-top: 0;
+    }
+    p:has(img) {
+      max-width: none;
+    }
+    img {
+      display: block;
+      margin: 0 auto;
+      width: auto;
+      height: auto;
+      max-width: unquote("min(100%, 1100px)");
+      max-height: 85vh;
+      border: none;
+    }
+    p + p img {
+      margin-top: 4rem;
+      @include breakpoint(large) {
+        margin-top: 6rem;
+      }
+    }
+  }
+
+  /* Quotes: the usual quote treatment, centered and a step larger */
+  .post-quote {
+    blockquote {
+      max-width: 47.5rem;
+      margin: 3rem auto 0;
+      p {
+        font-size: 1.6rem;
+        line-height: 1.6;
+      }
+    }
+    &.post-quote--short blockquote p {
+      font-size: $font-size-large;
+      line-height: 1.4;
+    }
+    blockquote + p {
+      text-align: center;
+      margin-top: 2rem;
+    }
+  }
+
+  .post-date {
+    text-align: center;
+    color: $medium-gray;
+    font-size: $font-size-small;
+    margin-top: 1rem;
+  }
+
+  .post-bio {
+    max-width: 41.5rem;
+    margin: 4rem auto 0;
   }
 }
 

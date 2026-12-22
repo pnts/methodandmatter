@@ -34,17 +34,18 @@
     />
 
     <!-- Use the title from a page's frontmatter if it has one -->
-    <title>METHOD & MATTER | <%= current_page.data.title %></title>
+    <%# Updated by Claude Code - 2026-12-22: page_title falls back for untitled blog posts (quotes, images) and builds reading titles %>
+    <title>METHOD & MATTER | <%= page_title(current_page) %></title>
 
     <!-- OG tags -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="<%= current_page.data.title %>" />
+    <meta property="og:title" content="<%= page_title(current_page) %>" />
     <meta property="og:description" content="<%= current_page.data.description %>" />
     <meta property="og:url" content="<%= 'https://methodandmatter.com' + current_page.url %>" />
     <meta property="og:image" content="<%= 'https://methodandmatter.com/' + 'images/' + current_page.data.image %>" />
 
     <!-- Twitter Cards -->
-    <meta name="twitter:title" content="<%= current_page.data.title %>" />
+    <meta name="twitter:title" content="<%= page_title(current_page) %>" />
     <meta name="twitter:description" content="<%= current_page.data.description %>" />
     <meta name="twitter:image:src" content="<%= 'https://methodandmatter.com/' + 'images/' + current_page.data.image %>" />
     <meta name="twitter:tile:image" content="<%= 'https://methodandmatter.com/' + 'images/' + current_page.data.image %>" />
@@ -106,7 +107,7 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "<%= current_page.data.title %>",
+      "headline": "<%= page_title(current_page) %>",
       "description": "<%= current_page.data.description %>",
       "author": {
         "@type": "Person",

@@ -15,9 +15,11 @@ layout: false
     items << { title: a.data.title, url: a.url, date: a.date.to_time, category: 'Essay', body: a.body }
   end
 
+  # Updated by Claude Code - 2026-12-22: post types — issues are "Words Make Worlds", everything else "Blog"; untitled posts fall back to their quote or caption
   blog('words-make-worlds').articles.each do |a|
-    category = a.data.kind == 'note' ? 'Blog' : 'Words Make Worlds'
-    items << { title: a.data.title, url: a.url, date: a.date.to_time, category: category, body: a.body }
+    category = a.data.issue ? 'Words Make Worlds' : 'Blog'
+    body = a.body
+    items << { title: post_display_title(a, body), url: a.url, date: a.date.to_time, category: category, body: body }
   end
 
   sitemap.resources.select { |r|

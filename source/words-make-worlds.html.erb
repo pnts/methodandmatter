@@ -12,20 +12,29 @@ layout: content
   </div>
 
   <div class="col-2">
-      <%# Updated by Claude Code - 2026-12-21: notes show their linked title (replaces the permalink); one list wraps all entries %>
+      <%# Updated by Claude Code - 2026-12-22: post types — issues show title + description; notes and reading show title + body; quotes and images show in full with a # permalink, no dates %>
       <ul class="issue-list">
         <% blog('words-make-worlds').articles.each do |article| %>
-          <% if article.data.kind == 'note' %>
-            <li class="issue-note">
-              <h3><%= link_to article.data.title, article %></h3>
-              <%= article.body %>
+          <% kind = article.data.kind.to_s %>
+          <% if article.data.issue %>
+            <li>
+              <h3><%= link_to post_title(article), article %></h3>
+              <h4><%= article.data.description %></h4>
+            </li>
+          <% elsif untitled_post?(article) %>
+            <% body = article.body %>
+            <li class="issue-note issue-untitled post-<%= kind %><%= quote_size_class(article, body) %>">
+              <%= body %>
+              <a href="<%= article.url %>" class="post-permalink" aria-label="Permalink">#</a>
             </li>
           <% else %>
-            <li>
-              <h3><%= link_to article.data.title, article %></h3>
-              <h4><%= article.data.description %></h4>
+            <li class="issue-note post-<%= kind.empty? ? 'note' : kind %>">
+              <h3><%= link_to post_title(article), article %></h3>
+              <%# Updated by Claude Code - 2026-12-22: reading posts get each link's site above its title %>
+              <%= reading_sources(article, article.body) %>
             </li>
           <% end %>
         <% end %>
       </ul>
+  </div> <%# Added by Claude Code - 2026-12-22: closes col-2 (was missing) %>
 </section>
