@@ -15,6 +15,9 @@ page '/*.xml', layout: false
 page '/*.json', layout: false
 page '/*.txt', layout: false
 
+# Added by Claude Code - 2026-12-22: the email preview script's output stays local, never published
+ignore 'email_preview.html'
+
 
 # Redirects are now handled by Netlify's _redirects file
 

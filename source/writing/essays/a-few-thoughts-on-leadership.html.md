@@ -14,7 +14,7 @@ subtitle: "The leadership required today is both deeply personal as well as coll
 category: Leadership # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
-selected: 4
+selected: 1
 ---
 
 I talk a lot in this here newsletter about leading teams and organizations, but today I want to step into a different conversation—one about leadership in uncertain times—and explore what is being asked of us as old worlds fall away and new ones emerge.

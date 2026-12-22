@@ -15,7 +15,7 @@ subtitle: "The world faces an unprecedented number of challenges, but that doesn
 category: Leadership # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
-selected: 3 # Added by Claude Code - 2026-12-21: shown in Selected at the top of Resources (stand-in for essays)
+selected: 2
 ---
 
 There is a simple check-in I like to use when I’m facilitating groups and coaching teams. Some of you may know it—it’s referred to as the Traffic Light Check-in. I picked the practice up from a [Reboot](https://reboot.io) Circle I was in many years ago, and they in turn learned it from one of their former colleagues. Beyond that, I am unsure of its origin.

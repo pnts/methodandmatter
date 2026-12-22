@@ -10,11 +10,11 @@ tags: leadership, ai, leadership fluency
 
 date: April 16th, 2026
 published: true
-subtitle: "A framework for leadership in an increasingly AI world." 
+subtitle: "A framework for leadership in an increasingly AI world."
 category: Leadership # Added by Claude Code - 2026-12-21
 original: Words Make Worlds # Added by Claude Code - 2026-12-21
 olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
-selected: 1
+selected: 3
 ---
 
 Like all of you, I’ve been thinking a lot about the role of leadership in a world where AI transforms the way we work. Or rather, thinking about _how to think about_ leadership in a business environment that is increasingly integrating AI into organizational processes.

@@ -1644,15 +1644,16 @@ p.teacher {
     p:first-child {
       margin-top: 0;
     }
+    /* Updated by Claude Code - 2026-12-22: the 1100px cap sits on the photo's paragraph (the build's CSS minifier can't read min()) */
     p:has(img) {
-      max-width: none;
+      max-width: 1100px;
     }
     img {
       display: block;
       margin: 0 auto;
       width: auto;
       height: auto;
-      max-width: unquote("min(100%, 1100px)");
+      max-width: 100%;
       max-height: 85vh;
       border: none;
     }
