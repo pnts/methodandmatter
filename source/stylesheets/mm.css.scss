@@ -1501,6 +1501,7 @@ p.teacher {
       margin-top: 1rem;
       color: $medium-gray;
       font-size: 1.1rem;
+      line-height: 1.4rem !important;
     }
   }
   .post-quote--short blockquote p {
@@ -1587,7 +1588,7 @@ p.teacher {
     }
     .post-image p + p {
       font-size: $font-size-small;
-      line-height: 1.6;
+      line-height: 1.4;
     }
   }
 
@@ -1637,7 +1638,7 @@ p.teacher {
       text-align: center;
       color: $medium-gray;
       font-size: $font-size-small;
-      line-height: 1.6;
+      line-height: 1.4;
       margin: 1.25rem auto 0;
       max-width: 41.5rem;
     }
@@ -1656,6 +1657,13 @@ p.teacher {
       max-width: 100%;
       max-height: 85vh;
       border: none;
+    }
+    /* Added by Claude Code - 2026-12-23: on desktop, tall photos show about 700px wide (wider than in the feed) and may run past the screen */
+    p.tall img {
+      @include breakpoint(large) {
+        width: 44rem;
+        max-height: none;
+      }
     }
     p + p img {
       margin-top: 4rem;

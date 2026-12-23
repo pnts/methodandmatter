@@ -13,7 +13,8 @@
       <% end %>
 
       <%# Updated by Claude Code - 2026-12-22: reading posts get each link's site above its title %>
-      <% post_html = reading_sources(current_page, yield) %>
+      <%# Updated by Claude Code - 2026-12-23: tall photos are marked so they can show wider %>
+      <% post_html = tall_photos(current_page, reading_sources(current_page, yield)) %>
       <article class="post-<%= current_page.data.kind || 'note' %><%= quote_size_class(current_page, post_html) %>">
         <%= post_html %>
       </article>

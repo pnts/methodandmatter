@@ -89,12 +89,16 @@ helpers do
     text.empty? ? 'Words Make Worlds' : text
   end
 
-  # "post-quote--short" for quotes under ~140 characters, which are set a step larger
+  # "post-quote--short" for short quotes (see below), which are set a step larger
   def quote_size_class(page, body = nil)
     return '' unless page.data.kind.to_s == 'quote'
+    # Updated by Claude Code - 2026-12-23: frontmatter "size: short" or "size: regular" overrides the count;
+    # otherwise quotes under 200 characters (was 140) count as short
+    return ' post-quote--short' if page.data[:size].to_s == 'short'
+    return '' if page.data[:size].to_s == 'regular'
     html = body || (page.respond_to?(:body) ? page.body : '')
     text = html[%r{<blockquote>(.*?)</blockquote>}m, 1].to_s.gsub(/<[^>]+>/, '').strip
-    text.length < 140 ? ' post-quote--short' : ''
+    text.length < 200 ? ' post-quote--short' : ''
   end
 
   # Added by Claude Code - 2026-12-22: reading posts show each link's site above its title,
@@ -123,6 +127,22 @@ helpers do
         label.content = host
         link.add_previous_sibling(label)
       end
+    end
+    doc.to_html
+  end
+
+  # Added by Claude Code - 2026-12-23: on a photo post's own page, a photo taller than it is wide
+  # gets a "tall" class on its paragraph, so it can show wider than the height cap allows
+  def tall_photos(page, html)
+    return html unless page.data.kind.to_s == 'image'
+    require 'nokogiri'
+    require 'fastimage'
+    doc = Nokogiri::HTML::DocumentFragment.parse(html.to_s)
+    doc.css('p > img').each do |img|
+      src = img['src'].to_s
+      next unless src.start_with?('/')
+      size = FastImage.size(File.join(__dir__, 'source', src))
+      img.parent['class'] = [img.parent['class'], 'tall'].compact.join(' ') if size && size[1] > size[0]
     end
     doc.to_html
   end

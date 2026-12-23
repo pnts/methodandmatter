@@ -38,7 +38,7 @@ It also gives people a chance to support each other. For the yellow check-in abo
 
 The colors apparently map to the nervous system in the style of Polyvagal theory—green meaning you are in the rest and digest mode of the parasympathetic nervous system, yellow indicates sympathetic activation of the fight/flight response, and red is freeze, aka dorsal collapse.
 
-### Is it okay to be green?
+## Is it okay to be green?
 I introduced this check-in to a group of deeply caring folks who work in a high-stress, high-stakes environment and who are feeling the impact of federal funding cuts for at-risk communities.
 
 They picked up the color language immediately and pointed to a challenge inherent in their work—they were always yellow, all the time, by the very nature of what they did. Could they even be green?
@@ -47,7 +47,7 @@ As the conversation unfolded, something even more fundamental came to light. Man
 
 I will note that when I teach the traffic light check-in, I describe green as being present and able to tend to what is needed in the moment. I never describe it as being happy or carefree, though they can sometimes be part of being green. But they aren’t all that can happen.
 
-### What being green really means
+## What being green really means
 Being green means that we have the capacity to be with whatever is showing up without getting so activated we can’t respond.  It doesn’t necessarily mean we are in a great mood, but that we have the presence and capacity to fully feel the feels.
 
 Being green means we are attuned to our emotions. The ones that lift us up into connected and creative states, and the ones that show up when we encounter a world that doesn’t align with our values.
@@ -56,7 +56,7 @@ The key to being green is being present and feeling what is present, rather than
 
 It is entirely possible to be green and sad. Or red and joyful.
 
-### Embodied Self-Awareness
+## Embodied Self-Awareness
 To understand this, I want to briefly remap the definitions of the colors based on Alan Fogel’s research on Embodied Self-Awareness (ESA).
 
 The basic idea (and I am over simplifying for the sake of brevity) behind ESA is that it is the ability _feel_ ourselves as living, sensing beings that invokes the parasympathetic rest-and-digest response. When we _think_ about ourselves conceptually we are invoking various neural networks in the brain that rely on the sympathetic nervous system. It is only when we can drop fully into the experiencing self that we can access the restorative qualities of emotions.
@@ -67,7 +67,7 @@ Yellow is a modulated state where we have the capacity to alternate between focu
 
 Red means we feel stuck and cannot modulate our felt experience, thoughts, or nervous system activation. There’s no space to breathe, no rest, no relief. We feel trapped in painful emotions, ruminative thoughts, or overwhelming sensations without the ability to shift or find perspective.
 
-### On sadness and joy
+## On sadness and joy
 Let’s run through red, yellow, and green for sadness and joy, to get a sense of how this works.
 
 **Red sadness:** In red states, it is common for feelings to be suppressed. Sadness often comes with the physiological counterpart of crying, which has a number of health benefits. When people suppress crying, the sadness is internalized and can fuel ongoing rumination about negative experiences, which leads to feelings of exhaustion and burnout. When crying does happen in a red state, it is the sympathetic nervous system that stays activated so the tears don’t have the soothing effect they would if sadness was experienced in a yellow or green state.
@@ -82,7 +82,7 @@ Let’s run through red, yellow, and green for sadness and joy, to get a sense o
 
 **Green joy:** Joy in this state comes with a sense of deep okayness. The body relaxes and lets go of protective tension, there may be a sense of warmth and release, or the possibility for restoration and healing. People often feel qualities of presence like contentment, peace, and aliveness or total surrender, compassion, love, and receptivity. The face softens and people often appear younger and with bright, smiling eyes.
 
-### 90 seconds
+## 90 seconds
 It is true that emotions generally take around 90 seconds to run their course. But that is ONLY if we are in a green state of presence. When we have the capacity to be with the emotion and fully feel it, free of stories, it comes in cleanly to share its message before dissipating. But if we mess with it in any way, then that emotion is going to hang around for a lot longer.
 
 I’ve spoken about my Kung Fu training in previous issues, and once again there are useful lessons that can be applied here. Being green is about being in a relaxed and open state of readiness, aware and responsive to whatever might happen.
@@ -93,7 +93,7 @@ Instead, I practice staying relaxed. If something shows up that needs attention,
 
 The same goes for being green.
 
-### On being green
+## On being green
 So I want to say, to all those caring leaders out there, it is absolutely okay to be green.
 
 We _need_ you to be green. Be present and open. Feel the emotions that come through and let them flow. Not just the ones that alert you to what isn’t right in the world, but the ones that remind you of what is _already_ right. The wonder of being alive, the love you have for special people in your life, the joy of connection and doing something meaningful.  
