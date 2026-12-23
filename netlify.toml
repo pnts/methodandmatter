@@ -1,0 +1,5 @@
+# Added by Claude Code - 2026-12-23: Netlify builds the site from source on every push
+# (Ruby version comes from .ruby-version)
+[build]
+  command = "bundle exec middleman build"
+  publish = "build"

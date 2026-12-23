@@ -1,33 +1,43 @@
 ---
-title: Executive Coaching for Leaders and Teams
-description: Executive and team coaching for visionary leaders and teams committed to building a better world. Resources, newsletters, essays, and guides for support along the way.
-keywords: executive coach, leadership coach, executive team coach, leadership team coach, design leadership coaching, executive team coaching, Andrea Mignolo
+title: Coaching for Leaders and Teams Who Have Lost Their Spark # Updated by Claude Code - 2026-12-22: metadata pass
+description: "Executive and team coaching for leaders and teams who have lost their spark. Get back to purpose, meaning, and impact, and the work that is uniquely yours to do." # Updated by Claude Code - 2026-12-22: metadata pass
+keywords: executive coach, leadership coach, executive coaching, team coaching, leadership team coaching, Andrea Mignolo # Updated by Claude Code - 2026-12-22: metadata pass
 image: "og/og-symbol.png"
 layout: content
 ---
 
 <section class="hero full-width">
   <div class="text">
-    <h1>For <%= link_to('senior leaders', 'who') %> facing complex organizational challenges who want to do meaningful work without losing themselves.</h1>
+    <h1>Coaching for <%= link_to('leaders', 'executive-coaching') %> and <%= link_to('teams', 'team-coaching') %> who have lost their spark.</h1>
   </div>
   <hr />
 </section>
 
 <section class="full-width">
     <div class="nav-paragraphs premise">
-      <h2>Does it sometimes feel like you have to be someone you’re not in order to be an effective leader?</h2>
+      <h2>One day you wake up and notice that something doesn’t feel quite right. </h2>
 
-      <h3>You’ve worked hard to get here. Some days you’re on fire, and other days you feel reactive and exhausted, wondering where your confidence went.</h3>
+      <h3>Outwardly, things are moving. You’ve built a great team, found your dream role, achieved many of the milestones you’ve set, and yet it feels like something has been disconnected.</h3>
 
-      <h3>This oscillation between flow and frustration is common on the leadership journey, and frequently shows up when leaders are pushing up against their growth edge, where fear based patterns and limiting beliefs can be the loudest.</h3>
+      <p>You might notice a slight empty, hollow feeling or a sense of unease occasionally creeping in. So you double down on your work, push forward with more urgency, and demand more from those around you. </p>
 
-      <h3>The good news is that there is nothing wrong with you. This is, in fact, a wonderful place to be. It is a sign that you are ready to evolve your leadership into something more aligned and true to who you really are.</h3>
+      <p>The hollow feeling doesn’t go away. Your edges start to feel a little raw, and you notice you are more reactive, more easily set off. There are moments when self-doubt creeps in, and the strong sense of conviction that has been by your side starts to feel a little frail.</p>
+
+      <p>You push even harder. Head down, focused, moving so fast that by the time you finally look up, you no longer recognize where you are.</p>
+
+      <h2>This is a totally normal part of living and leading in the 21st century.</h2>
+
+      <h3>The world is changing so fast it can be hard to remember our own name, let alone what we set out to do.</h3>
+
+      <p>Curiously, we often have to get lost in order to find the original spark that started it all. To get back to purpose, meaning, and impact, and to do the work that is uniquely ours to do.</p>
+
+      <p>Sound familiar? <%= link_to('Let’s Talk!', 'conversation') %></p>
     </div>
 
     <hr />
 
     <div class="nav-paragraphs">
-      <div class="about-company"><h2>METHOD & MATTER is a leadership and work coaching company based in San Francisco, offering executive coaching for <%= link_to('leaders', 'executive-coaching') %> and <%= link_to('teams', 'team-coaching') %>, cohort-based <%= link_to('leadership programs', 'leadership-programs') %>, and in-person experiential <%= link_to('offsites', 'offsites') %>.</h2></div>
+      <div class="about-company"><h2>METHOD & MATTER is a leadership coaching company that helps <%= link_to('leaders', 'executive-coaching') %> and <%= link_to('teams', 'team-coaching') %> do the most important work of their lives. </h2></div>
     </div>
 
 </section>
@@ -36,7 +46,8 @@ layout: content
     <!-- Featured content grid — Added by Claude Code - 2026-06-06 -->
     <div class="featured-content">
       <%
-        wmw_articles   = blog("words-make-worlds").articles.select { |a| a.data.published != false }.first(3)
+        # Updated by Claude Code - 2026-12-22: quotes and images stay off the homepage cards
+        wmw_articles   = blog("words-make-worlds").articles.select { |a| a.data.published != false && !untitled_post?(a) }.first(3)
         essay_articles = blog("essays").articles.select { |a| a.data.published != false }.sample(2)
 
         guide_resources = sitemap.resources.select { |r|
@@ -118,12 +129,12 @@ layout: content
         <% if wmw_articles[0] %>
           <% wmw_is_article = wmw_articles[0].data.respond_to?(:issue) && wmw_articles[0].data.issue %>
           <a href="<%= wmw_articles[0].url %>" class="card card--wmw <%= wmw_is_article ? 'card--primary' : 'card--note' %>">
-            <span class="card-label"><%= wmw_is_article ? 'Words Make Worlds' : 'Note' %></span>
+            <span class="card-label"><%= wmw_is_article ? 'Words Make Worlds' : 'Blog' %></span> <%# Updated by Claude Code - 2026-12-21: note cards labeled "Blog" %>
             <% if wmw_is_article %>
               <span class="card-issue">№&nbsp;<%= wmw_articles[0].data.issue %></span>
-              <h3 class="card-title" style="font-size: <%= card_title_size.(wmw_articles[0].title, :article) %>"><%= wmw_articles[0].title %></h3>
+              <h3 class="card-title" style="font-size: <%= card_title_size.(post_title(wmw_articles[0]), :article) %>"><%= post_title(wmw_articles[0]) %></h3>
             <% else %>
-              <h3 class="card-title" style="font-size: <%= card_title_size.(wmw_articles[0].title, :note) %>"><%= wmw_articles[0].title %></h3>
+              <h3 class="card-title" style="font-size: <%= card_title_size.(post_title(wmw_articles[0]), :note) %>"><%= post_title(wmw_articles[0]) %></h3>
             <% end %>
           </a>
         <% end %>
@@ -153,11 +164,11 @@ layout: content
         <% wmw_articles[1..2].compact.each do |article| %>
           <% is_article = article.data.respond_to?(:issue) && article.data.issue %>
           <a href="<%= article.url %>" class="card card--wmw card--secondary<%= ' card--note' unless is_article %>">
-            <span class="card-label"><%= is_article ? 'Words Make Worlds' : 'Note' %></span>
+            <span class="card-label"><%= is_article ? 'Words Make Worlds' : 'Blog' %></span> <%# Updated by Claude Code - 2026-12-21: note cards labeled "Blog" %>
             <% if is_article %>
               <span class="card-issue">№&nbsp;<%= article.data.issue %></span>
             <% end %>
-            <h3 class="card-title" style="font-size: <%= card_title_size.(article.title, :small) %>"><%= article.title %></h3>
+            <h3 class="card-title" style="font-size: <%= card_title_size.(post_title(article), :small) %>"><%= post_title(article) %></h3>
           </a>
         <% end %>
 
@@ -184,12 +195,13 @@ layout: content
 
     <div class="mini-bio nav-paragraphs">
       <%= image_tag("amignolo-profile-web-square.jpg") %>
-      <p>👋 Hi! I’m <%= link_to('Andi', 'about') %> (she/her) a leadership coach who helps executives navigate complex challenges with intention, clarity, and creativity. With extensive training in integral and somatic coaching plus real-world leadership experience, I guide leaders to stop hiding their gifts and start leading from their center.</p>
+      <p>👋 Hi! I’m <%= link_to('Andi', 'about') %> (she/her), a leadership coach working with <%= link_to('leaders', 'executive-coaching') %> and <%= link_to('teams', 'team-coaching') %> to regain their spark. With extensive training in integral and somatic coaching plus real-world leadership experience, I help <%= link_to('folks', 'who') %> get back to the work that matters most in service of building the world they dream of.</p>
     </div>
 
     <hr />
 
-    <div class="nav-paragraphs">
-      <%= partial "nav_lockup" %>
+    <!-- Updated by Claude Code - 2026-12-19: "Where to next?" kept on the homepage only, inlined (shared partial retired) -->
+    <div class="nav-paragraphs nav-lockup">
+      <h4><strong>Where to next?</strong> Learn more about <%= link_to('leadership coaching', 'executive-coaching') %>, <%= link_to('team coaching', 'team-coaching') %>, and <%= link_to('who I work with', 'who') %>. Ready to take the next step? <%= link_to('Get in touch.', 'conversation') %></h4>
     </div>
   </section>

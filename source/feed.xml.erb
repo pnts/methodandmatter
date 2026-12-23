@@ -1,55 +1,69 @@
 ---
 layout: false
 ---
+<%# Rebuilt by Claude Code - 2026-12-22: one site-wide feed — the 25 most recent essays, guides, and blog entries %>
+<%
+  site = "https://methodandmatter.com"
+  esc = ->(s) { ERB::Util.html_escape(s.to_s) }
+  # Root-relative src/href inside posts become full URLs so they work in feed readers
+  absolutize = ->(html) { html.to_s.gsub(/(src|href)="\/(?!\/)/) { %(#{$1}="#{site}/) } }
+  to_time = ->(d) { d.respond_to?(:to_time) ? d.to_time : (Date.parse(d.to_s).to_time rescue nil) }
 
+  items = []
+
+  blog('essays').articles.each do |a|
+    items << { title: a.data.title, url: a.url, date: a.date.to_time, category: 'Essay', body: a.body }
+  end
+
+  # Updated by Claude Code - 2026-12-22: post types — issues are "Words Make Worlds", everything else "Blog"; untitled posts fall back to their quote or caption
+  blog('words-make-worlds').articles.each do |a|
+    category = a.data.issue ? 'Words Make Worlds' : 'Blog'
+    body = a.body
+    items << { title: post_display_title(a, body), url: a.url, date: a.date.to_time, category: category, body: body }
+  end
+
+  sitemap.resources.select { |r|
+    r.path.start_with?('writing/guides/') && r.path.end_with?('.html') &&
+    r.data.title && r.data.published != false
+  }.each do |g|
+    date = to_time.(g.data.date)
+    next unless date
+    items << { title: g.data.title, url: g.url, date: date, category: 'Guide', body: g.render(layout: false) }
+  end
+
+  items = items.sort_by { |i| i[:date] }.reverse.first(25)
+%>
 <?xml version="1.0" encoding="UTF-8"?>
-
 <rss version="2.0"
-	xmlns:content="http://purl.org/rss/1.0/modules/content/"
-	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
-	xmlns:dc="http://purl.org/dc/elements/1.1/"
-	xmlns:atom="http://www.w3.org/2005/Atom"
-	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
-	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
-
-	xmlns:georss="http://www.georss.org/georss"
-	xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
-	>
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
 
   <channel>
-    <title>method &#038; matter</title>
-    <atom:link href="https://methodandmatter.com/feed.xml" rel="self" type="application/rss+xml" />
-    <link>https://methodandmatter.com</link>
+    <title>METHOD &amp; MATTER</title>
+    <atom:link href="<%= site %>/feed.xml" rel="self" type="application/rss+xml" />
+    <link><%= site %></link>
+    <%# Updated by Claude Code - 2026-12-22: metadata pass %>
+    <description>Essays, guides, notes, and the Words Make Worlds newsletter from Andrea Mignolo.</description>
     <language>en-us</language>
     <generator>Middleman (Ruby)</generator>
-    <author>Andrea Mignolo</author>
-		<description>From the desk of Andrea Mignolo</description>
-		<meta property="og:image" content="https://methodandmatter.com/images/mm-round.png" />
     <image>
-      <url>https://methodandmatter.com/images/mm-round.png</url>
-      <title>method &#038; matter</title>
-      <link>https://methodandmatter.com</link>
+      <url><%= site %>/images/mm-round.png</url>
+      <title>METHOD &amp; MATTER</title>
+      <link><%= site %></link>
     </image>
 
-	<%
-    combined_articles = blog('essays').articles
-    combined_articles.each do |article| %>
-
-			<item>
-        <title>[<%= article.data.label %>] <%= article.data.subtitle %></title>
-        <link><%= "https://methodandmatter.com" + article.url %></link>
-        <guid><%= "https://methodandmatter.com" + article.url %></guid>
-				<pubDate><%= article.date.utc.rfc822 %></pubDate>
-        <author>Andrea Mignolo</author>
-
-
-				<description>
-					<![CDATA[
-						<%= article.body %>
-					]]>
-				</description>
-			</item>
-	<% end %>
-
+    <% items.each do |item| %>
+    <% url = site + "/" + item[:url].sub(%r{\A/+}, '') %>
+    <item>
+      <title><%= esc.(item[:title]) %></title>
+      <link><%= url %></link>
+      <guid isPermaLink="true"><%= url %></guid>
+      <pubDate><%= item[:date].utc.rfc822 %></pubDate>
+      <dc:creator>Andrea Mignolo</dc:creator>
+      <category><%= item[:category] %></category>
+      <description><![CDATA[<%= absolutize.(item[:body]) %>]]></description>
+    </item>
+    <% end %>
   </channel>
 </rss>

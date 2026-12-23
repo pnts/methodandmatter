@@ -21,3 +21,6 @@ Thumbs.db
 # Email pipeline — Added by Claude Code - 2026-06-08
 .env
 source/email_preview.html
+
+# Netlify builds the site itself — Added by Claude Code - 2026-12-23
+build/

@@ -1,25 +1,35 @@
 
 <% wrap_layout :layout do %>
 
+<%# Updated by Claude Code - 2026-12-22: quote and image posts use a centered "gallery" page; notes and reading keep the usual page %>
+<% gallery = untitled_post?(current_page) %>
 <main>
-  <section class="content short">
-    <div class="col-1 notes">
-      <span>This is a <%= link_to('Words Make Worlds', 'words-make-worlds', :class => "wmw") %> note.</span>
-      <h1><%= current_page.data.title %></h1>
-      <span class="date"><%= current_page.data.date %></span>
+  <section class="<%= gallery ? 'post-gallery' : 'content short' %>">
+    <div class="<%= gallery ? 'notes post-gallery-inner' : 'col-1 notes' %>">
+      <%# Removed "This is a Words Make Worlds note." label (types aren't shown to readers) - Claude Code - 2026-12-21 %>
+      <%# Updated by Claude Code - 2026-12-22: post types — reading gets its automatic title; quotes and images lead without a heading %>
+      <% if (heading = post_title(current_page)) %>
+        <h1><%= heading %></h1>
+      <% end %>
 
-      <article>
-        <%= yield %>
+      <%# Updated by Claude Code - 2026-12-22: reading posts get each link's site above its title %>
+      <%# Updated by Claude Code - 2026-12-23: tall photos are marked so they can show wider %>
+      <% post_html = tall_photos(current_page, reading_sources(current_page, yield)) %>
+      <article class="post-<%= current_page.data.kind || 'note' %><%= quote_size_class(current_page, post_html) %>">
+        <%= post_html %>
       </article>
+      <p class="post-date"><%= current_page.data.date %></p>
 
+      <div class="post-bio">
       <hr />
 
       <div class="mini-bio">
         <%= image_tag("amignolo-profile-web-square.jpg", alt: "Andrea Mignolo, Professional Certified Coach") %>
-        <p><%= link_to('Andrea Mignolo', 'about') %> is an executive coach based in San Francisco. She's a Professional Certified Coach with the International Coaching Federation and holds an MBA from Weatherhead School of Management with a focus on leadership and organizational design.</p>
+        <p><%= link_to('Andrea Mignolo', 'about') %> is a leadership coach working with <%= link_to('leaders', 'executive-coaching') %> and <%= link_to('teams', 'team-coaching') %> to regain their spark. With extensive training and real-world leadership experience, she helps folks get back to the work that matters most in service of building the world they dream of.
       </div>
 
       <hr />
+      </div>
     </div>
 
   </section>

@@ -34,17 +34,18 @@
     />
 
     <!-- Use the title from a page's frontmatter if it has one -->
-    <title>METHOD & MATTER | <%= current_page.data.title %></title>
+    <%# Updated by Claude Code - 2026-12-22: page_title falls back for untitled blog posts (quotes, images) and builds reading titles %>
+    <title>METHOD & MATTER | <%= page_title(current_page) %></title>
 
     <!-- OG tags -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="<%= current_page.data.title %>" />
+    <meta property="og:title" content="<%= page_title(current_page) %>" />
     <meta property="og:description" content="<%= current_page.data.description %>" />
     <meta property="og:url" content="<%= 'https://methodandmatter.com' + current_page.url %>" />
     <meta property="og:image" content="<%= 'https://methodandmatter.com/' + 'images/' + current_page.data.image %>" />
 
     <!-- Twitter Cards -->
-    <meta name="twitter:title" content="<%= current_page.data.title %>" />
+    <meta name="twitter:title" content="<%= page_title(current_page) %>" />
     <meta name="twitter:description" content="<%= current_page.data.description %>" />
     <meta name="twitter:image:src" content="<%= 'https://methodandmatter.com/' + 'images/' + current_page.data.image %>" />
     <meta name="twitter:tile:image" content="<%= 'https://methodandmatter.com/' + 'images/' + current_page.data.image %>" />
@@ -69,12 +70,13 @@
     <link rel="stylesheet" type="text/css" href="https://cloud.typography.com/6543216/6501012/css/fonts.css" />
     <%= stylesheet_link_tag "mm" %>
     <%= javascript_include_tag "mm" %>
+    <%# Updated by Claude Code - 2026-12-22: site-wide description matches the homepage %>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
         "name": "Method & Matter",
-        "description": "Executive and leadership coaching for visionary leaders. Professional coaching services including executive coaching, team coaching, and leadership development programs.",
+        "description": "Executive and team coaching for leaders and teams who have lost their spark. Get back to purpose, meaning, and impact, and the work that is uniquely yours to do.",
         "url": "https://methodandmatter.com",
         "logo": "https://methodandmatter.com/images/og/og-symbol.png",
         "image": "https://methodandmatter.com/images/og/og-symbol.png",
@@ -106,7 +108,7 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "<%= current_page.data.title %>",
+      "headline": "<%= page_title(current_page) %>",
       "description": "<%= current_page.data.description %>",
       "author": {
         "@type": "Person",
@@ -151,10 +153,10 @@
         </div>
         <nav>
           <ul>
-            <li class="coaching"><%= link_to('offerings', 'offerings') %> </li>
-            <li class="courses"><%= link_to('courses', 'courses') %> </li>
-            <li class="writing"><%= link_to('resources', 'writing') %> </li>
+            <li class="leaders"><%= link_to('leaders', 'executive-coaching') %> </li>
+            <li class="teams"><%= link_to('teams', 'team-coaching') %> </li>
             <li class="blog"><%= link_to('blog', 'words-make-worlds') %> </li>
+            <li class="writing"><%= link_to('resources', 'writing') %> </li>
             <li class="about"><%= link_to('about', 'about') %> </li>
           </ul>
         </nav>

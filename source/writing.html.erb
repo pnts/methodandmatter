@@ -1,82 +1,86 @@
 ---
-title: Essays, Guides, and Other Writing
-description: Essays, guides, and notes from the desk of Andrea Mignolo.
+title: Resources # Updated by Claude Code - 2026-12-22: metadata pass, matches the menu
+description: Selected essays, guides, an eBook, and talks on leadership and coaching from Andrea Mignolo. # Updated by Claude Code - 2026-12-22: metadata pass
 keywords: writing, essays, notes, research, leadership, purpose, life, soul
 image: "og/og-base.png"
 layout: content
 ---
 
-<section class="hero">
-  <div class="text">
-    <h1>Guides</h1>
-    <p></p>
+<%# Selected essays, ordered by their `selected:` frontmatter number - Updated by Claude Code - 2026-12-22: selected is now essays only %>
+<%
+  selected_essays = sitemap.resources.select { |r|
+    r.path.start_with?("writing/essays/") &&
+    r.data.respond_to?(:selected) && r.data.selected &&
+    r.data.published != false
+  }.sort_by { |r| r.data.selected.to_i }
+
+  # All published guides, newest first - Added by Claude Code - 2026-12-22
+  guides = sitemap.resources.select { |r|
+    r.path.start_with?("writing/guides/") && r.path.end_with?(".html") &&
+    r.data.title && r.data.published != false
+  }.sort_by { |r| Date.parse(r.data.date.to_s) rescue Date.new(1970,1,1) }.reverse
+%>
+
+<section class="content selected">
+  <div class="col-1">
+    <h2>Selected Essays</h2>
+  </div>
+
+  <div class="col-2">
+    <ul class="selected-essays">
+      <% selected_essays.each do |essay| %>
+        <li>
+          <a href="<%= essay.url %>">
+            <% if essay.data.category %><span class="selected-label"><%= essay.data.category %></span><% end %>
+            <span class="selected-title"><%= essay.data.title %></span>
+            <% if essay.data.subtitle %><span class="selected-subtitle"><%= essay.data.subtitle %></span><% end %>
+          </a>
+        </li>
+      <% end %>
+    </ul>
+    <%# Link to the full essay list - Added by Claude Code - 2026-12-22 %>
+    <p class="all-essays"><%= link_to 'All essays &rarr;', '/writing/essays/' %></p>
   </div>
 </section>
 
 <hr />
-<br/>
-<br/>
-<section class="two-col-equal essays">
-  <div class="box-1">
-    <h2 class="reversed"><%= link_to('Notes From the Emerging Future', "writing/guides/notes-emerging-future") %></h2>
-    <p>An exercise for connecting to what you most long for, finding your unique path, and building the capacity to live into future of your dreams.</p>
+
+<section class="content selected">
+  <div class="col-1">
+    <h2>Guides</h2>
   </div>
 
-  <div class="box-2">
-    <%#=link_to(image_tag("emerging-future.jpg"), "notes-emerging-future", :class => "no-border") %>
+  <div class="col-2">
+    <%# Guide cards with the masthead image - Added by Claude Code - 2026-12-22 %>
+    <ul class="selected-guides">
+      <% guides.each do |guide| %>
+        <% bg = guide.data.masthead.to_s[/url\([^)]*\)/] %>
+        <li>
+          <a href="<%= guide.url %>" class="selected-guide"<% if bg %> style="background-image: <%= bg %>"<% end %>>
+            <span class="selected-title"><%= guide.data.title %></span>
+            <% if guide.data.subtitle %><span class="selected-subtitle"><%= guide.data.subtitle %></span><% end %>
+          </a>
+        </li>
+      <% end %>
+    </ul>
   </div>
 </section>
 
-<section class="two-col-equal essays">
-  <div class="box-1">
-    <h2 class="reversed"><%= link_to('At the End of a Cycle', "writing/guides/end-of-a-cycle") %></h2>
-    <p>The end of the year, the equinox, the solistice, the end of a quarter&mdash;these can all be an auspicious and meaningful times to pause, reflect, and celebrate. This guide can help, whenever you feel called to do so. </p>
-  </div>
 
-  <div class="box-2">
-    <%#=link_to(image_tag("essays/moon-cycle.jpg"), "essays/end-of-a-cycle", :class => "no-border") %>
-  </div>
-
-</section>
-
-<section class="two-col-equal essays">
-  <div class="box-1">
-    <h2 class="reversed"><%= link_to('Building a Relationship with Change', "writing/guides/building-a-relationship-with-change") %></h2>
-    <p>Developing a healthy relationship to change is essential, both personally and professionally, to stay connected to ourselves while adjusting creatively to changing conditions.</p>
-
-  </div>
-
-  <div class="box-2">
-    <%#=link_to(image_tag("essays/change-border.jpg"), "essays/building-a-relationship-with-change", :class => "no-border") %>
-  </div>
-
-</section>
-
-<section class="two-col-equal essays">
-  <div class="box-1">
-    <h2 class="reversed"><%= link_to('Moments of Deep Rest', "writing/guides/moments-of-deep-rest") %></h2>
-    <p>When life accelerates beyond what the body can sustain, rest becomes essential. This guide is a brief introduction to Yoga Nidra, a form of non-sleep deep rest, and includes a 28 minute guided recording.</p>
-
-  </div>
-
-  <div class="box-2">
-    <%#=link_to(image_tag("essays/change-border.jpg"), "essays/building-a-relationship-with-change", :class => "no-border") %>
-  </div>
-
-</section>
-
+<%# Old Guides heading and text blocks removed - Claude Code - 2026-12-22: guides now show as cards above %>
 <hr />
 
-<section class="two-col-equal essays">
-  <div class="box-1 e-book">
-    <%=link_to(image_tag("ebook.png"), "https://assets.methodandmatter.com/docs/8-competencies.pdf") %>
-  </div>
-
-  <div class="box-2">
+<%# Updated by Claude Code - 2026-12-22: col-1/col-2 like the other sections; closed the col-2 div tag %>
+<section class="content">
+  <div class="col-1">
     <h2>eBook: How Great Leaders Coach</h2>
+  </div>
+
+  <div class="col-2 e-book">
+    <%=link_to(image_tag("ebook.png"), "https://assets.methodandmatter.com/docs/8-competencies.pdf") %>
     <p>I wrote this eBook after working with hundreds of leaders to turn difficult conversations into an opportunity to deepen trust and increase ownership with people on their team. </p>
 
-    <p>This isn’t so much a framework about what to say, but how to show up relationally with both yourself and the people around you. It’s about being present, believing in the capacity of others, and letting go of having all the answers. </p>
+    <p>Its primary focus is on how to show up relationally with both yourself and the people around you, and about being present, believing in the capacity of others, and letting go of having all the answers. </p>
 
     <p><%= link_to('Grab your copy', 'https://assets.methodandmatter.com/docs/8-competencies.pdf') %> &rarr;</p>
 
@@ -84,96 +88,35 @@ layout: content
 
 </section>
 
-<hr />
-
-<%= partial "fluency_webinar" %>
 
 <hr />
 
-<section class="hero">
-  <div class="text">
-    <h1>Talks</h1>
-    <p></p>
-  </div>
-</section>
-
-<hr />
-
-<section class="two-col-equal videos">
-  <div class="box-1">
-    <div class="videoWrapper">
-      <iframe src="https://player.vimeo.com/video/243835373?h=480d979041&color=ffffff&title=0&byline=0&portrait=0" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
-    </div>
-    <p>This is probably the most personal talk I've ever given, emerging from a disorienting and challenging time in my career—a moment Warren Bennis refers to as a “leadership crucible”. Though the talk is from 2017 I find it contains, in one form or another, many of core themes that have informed my work as both a leader and a coach.</p>
-    <%= link_to('View Slides &rarr;', "https://assets.methodandmatter.com/docs/leading-design.pdf", :class => "slides") %>
-  </div>
-
-  <div class="box-2">
-    <div class="videoWrapper">
-      <iframe width="640" height="360" src="https://www.youtube.com/embed/yH6-iv0M8_M?si=bgV50tuf830jsmy1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </div>
-      <p>
-        This talk explores several themes: 1) the relationship between being strategic and being connected, 2) when a leader should step into their power as a decision maker and when to invite more connectedness, and 3) how to see the two as mutually interrelated. When both are skillfully deployed, teams generate trust, unlock creativity, and drive outcomes.
-      </p>
-      <%= link_to('View Slides &rarr;', "https://assets.methodandmatter.com/docs/its-okay-to-be-the-boss.pdf", :class => "slides") %>
-  </div>
-</section>
-
-
-<hr />
-
-<section class="hero">
-  <div class="text">
-    <h1>Essays</h1>
-    <p></p>
-  </div>
-</section>
-
-<hr />
-
-<section class="content training">
+<section class="content">
   <div class="col-1">
-    <div class="essay-filters">
-      <h4>CATEGORIES</h4>
-      <%
-        essays = sitemap.resources.select { |r| r.path.start_with?('writing/essays/') }
-        categories = essays.map { |e| e.data.category }.compact.uniq.sort
-        category_counts = categories.map do |cat|
-          [cat, essays.count { |e| e.data.category == cat }]
-        end
-      %>
-      <!-- Updated by Claude Code - 2025-09-01: Changed from buttons to semantic unordered list -->
-      <ul>
-        <li>
-          <a href="#" class="filter-link active" data-category="all">
-            All Essays (<%= essays.length %>)
-          </a>
-        </li>
-        <% category_counts.each do |category, count| %>
-          <li>
-            <a href="#" class="filter-link" data-category="<%= category.downcase.gsub(/\s+/, '-') %>">
-              <%= category %> (<%= count %>)
-            </a>
-          </li>
-        <% end %>
-      </ul>
-    </div>
+    <h2>Talks</h2>
   </div>
 
   <div class="col-2">
-    <div class="essays-list">
-      <% sitemap.resources.select { |r| r.path.start_with?('writing/essays/') }
-      .sort_by { |r| Date.parse(r.data.date) rescue Date.new(1970,1,1) }
-      .reverse
-      .each do |post| %>
-        <div class="essay-item" data-category="<%= post.data.category.downcase.gsub(/\s+/, '-') if post.data.category %>">
-          <% if post.data.category %>
-            <span class="category-label"><%= post.data.category.upcase %></span>
-          <% end %>
-          <h3><%= link_to post.data.title, post.url %></h3>
-          <p><%= post.data.subtitle %></p>
-        </div>
-      <% end %>
+    <div class="videoWrapper">
+      <iframe src="https://player.vimeo.com/video/243835373?h=480d979041&color=ffffff&title=0&byline=0&portrait=0" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
     </div>
+    <p>This is probably the most personal talk I’ve ever given, emerging from a disorienting and challenging time in my career—a moment Warren Bennis refers to as a “leadership crucible”. Though the talk is from 2017, I find it contains, in one form or another, many of the core themes that have informed my work as both a leader and a coach.</p>
+    <p><%= link_to('View Slides &rarr;', "https://assets.methodandmatter.com/docs/leading-design.pdf", :class => "slides") %></p>
+
+  <div class="videoWrapper">
+    <iframe width="640" height="360" src="https://www.youtube.com/embed/yH6-iv0M8_M?si=bgV50tuf830jsmy1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
+    <p>
+      This talk explores several themes: 1) the relationship between being strategic and being connected, 2) when a leader should step into their power as a decision-maker and when to invite more connectedness, and 3) how to see the two as mutually interrelated. When both are skillfully deployed, teams generate trust, unlock creativity, and drive outcomes.
+    </p>
+    <p><%= link_to('View Slides &rarr;', "https://assets.methodandmatter.com/docs/its-okay-to-be-the-boss.pdf", :class => "slides") %></p>
+
 </section>
+
+<hr />
+
+
+<%= partial "fluency_webinar" %>
+
+
+<%# Essays list and filters moved to writing/essays - Claude Code - 2026-12-22 %>

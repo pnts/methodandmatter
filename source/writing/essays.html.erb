@@ -1,0 +1,64 @@
+---
+title: Essays # Added by Claude Code - 2026-12-22
+description: Essays by Andrea Mignolo on leadership, coaching, feedback, and living well in changing times. # Updated by Claude Code - 2026-12-22: metadata pass
+keywords: writing, essays, leadership, purpose, life, soul
+image: "og/og-base.png"
+layout: content
+---
+
+<%# Full essay list with category filters, moved from Resources - Added by Claude Code - 2026-12-22 %>
+<section class="hero">
+  <div class="text">
+    <h1>Essays</h1>
+    <p></p>
+  </div>
+</section>
+
+<hr />
+
+<section class="content training">
+  <div class="col-1">
+    <div class="essay-filters">
+      <h4>CATEGORIES</h4>
+      <%
+        essays = sitemap.resources.select { |r| r.path.start_with?('writing/essays/') }
+        categories = essays.map { |e| e.data.category }.compact.uniq.sort
+        category_counts = categories.map do |cat|
+          [cat, essays.count { |e| e.data.category == cat }]
+        end
+      %>
+      <!-- Updated by Claude Code - 2025-09-01: Changed from buttons to semantic unordered list -->
+      <ul>
+        <li>
+          <a href="#" class="filter-link active" data-category="all">
+            All Essays (<%= essays.length %>)
+          </a>
+        </li>
+        <% category_counts.each do |category, count| %>
+          <li>
+            <a href="#" class="filter-link" data-category="<%= category.downcase.gsub(/\s+/, '-') %>">
+              <%= category %> (<%= count %>)
+            </a>
+          </li>
+        <% end %>
+      </ul>
+    </div>
+  </div>
+
+  <div class="col-2">
+    <div class="essays-list">
+      <% sitemap.resources.select { |r| r.path.start_with?('writing/essays/') }
+      .sort_by { |r| Date.parse(r.data.date) rescue Date.new(1970,1,1) }
+      .reverse
+      .each do |post| %>
+        <div class="essay-item" data-category="<%= post.data.category.downcase.gsub(/\s+/, '-') if post.data.category %>">
+          <% if post.data.category %>
+            <span class="category-label"><%= post.data.category.upcase %></span>
+          <% end %>
+          <h3><%= link_to post.data.title, post.url %></h3>
+          <p><%= post.data.subtitle %></p>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
