@@ -6,7 +6,7 @@ layout: wmw-note
 image: "og/og-words-make-worlds.png"
 ---
 
-I have to admit, I have been pretty squarely in the Living Things are Not Machines (LTNM) camp for some time, so I really appreciated [this article](https://www.noemamag.com/living-things-are-not-machines-also-they-totally-are/) in Noema magazine from Michael Levin (whose work I have been following for some time). 
+I have to admit, I have been pretty squarely in the Living Things are Not Machines (LTNM) camp for most my life, so I really appreciated [this article](https://www.noemamag.com/living-things-are-not-machines-also-they-totally-are/) in Noema magazine from Michael Levin (whose work I have been following for some time). 
 
 After spending some time with the piece, I think I am ready to scramble the categorical lines I held as sacred and embrace something a bit… weirder. Not that living things are machines (also they totally are), but that our adherence to binary thinking and old hierarchies of categorization have gotten in the way of our ability to see and think about the world we live in. This is an approach I find quite convincing. 
 
