@@ -1,7 +1,7 @@
 ---
 layout: false
 ---
-<%# Rebuilt by Claude Code - 2026-12-22: one site-wide feed — the 25 most recent essays, guides, and blog entries %>
+<%# Rebuilt by Claude Code - 2026-12-22: one site-wide feed — the most recent essays, guides, and blog entries %>
 <%
   site = "https://methodandmatter.com"
   esc = ->(s) { ERB::Util.html_escape(s.to_s) }
@@ -31,7 +31,8 @@ layout: false
     items << { title: g.data.title, url: g.url, date: date, category: 'Guide', body: g.render(layout: false) }
   end
 
-  items = items.sort_by { |i| i[:date] }.reverse.first(25)
+  # Updated by Claude Code - 2026-12-24: 10 most recent (was 25), so new subscribers aren't flooded with older essays
+  items = items.sort_by { |i| i[:date] }.reverse.first(10)
 %>
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
