@@ -22,7 +22,7 @@ I must have been around 10 or 11 years old the winter I realized how vast the un
 
 A storm tumbled through our town leaving eight inches of snow in its wake. The next day the temperature warmed enough to rain and then rapidly dropped below zero, transforming the top inches of snow into a thick layer of ice—a hardy crust that you could walk on top of and not break through. For adults this was probably a pain in the butt, but for us kids it was a magical playground.
 
-It only took one stupidly fast and uncontrollable run down the hill in our back yard for my brother and I to realize how treacherous the situation was. Normally we could maneuver our sleds into a controlled landing by dragging one or both arms in the snow, like a rudder, and easily avoid crashing into the pine trees lining the bottom. But with the ice there was no dragging, only careening, our tiny faces slapped with pine needles before an unceremonious and sudden encounter with a tree trunk.
+It only took one stupidly fast and uncontrollable trip down the hill in our back yard, in a flimsy plastic sled, for my brother and I to realize how treacherous the situation was. Normally we could maneuver our sleds into a controlled landing by dragging one or both arms in the snow, like a rudder, and easily avoid crashing into the pine trees lining the bottom. But with the ice there was no dragging, only careening, our tiny faces slapped with pine needles before an unceremonious and sudden encounter with a tree trunk.
 
 We also realized we couldn’t make it back up the hill, everything was so slippery. We had to chip hand holes into the ice with sticks to create anchors so we wouldn’t slide to the bottom and have to start the climb all over.
 
@@ -72,14 +72,21 @@ So you can meditate a bunch, go on wellness retreats, drop yourself into a senso
 
 Here’s an easy one you can start doing right now: every day, for the next two weeks, commit to taking a 15 minute walk. Focus on being completely present and seeing everything “new” as if from a child’s perspective. As Kai Sky recommends, “Imagine something that gives you joy. Got it? Now go and be like that all day long. (Yes, it is that simple…).”  
 
-I also recorded a [short, guided meditation](https://drive.google.com/file/d/13Rp4nSgfWZ__tFs-aK94Vvl-caO9V4jS/view?usp=sharing) you can use to connect with a past experience of awe to use as a resource. Over time, the image or memory may fade, but the imprint of the somatic state will remain.
+I also recorded a [short, guided meditation][1] you can use to connect with a past experience of awe to use as a resource. Over time, the image or memory may fade, but the imprint of the somatic state will remain.
 
 ---
 
 ### Additional Reading on Awe:
 
-- [Finding Awe Amid Everyday Splendor](https://www.noemamag.com/finding-awe-amid-everday-splendor/)
-- [How Emotions are Made](https://lisafeldmanbarrett.com/books/how-emotions-are-made/)
-- [The Power of Everyday Awe](https://hbr.org/2023/01/the-power-of-everyday-awe)
-- [Awe as a Pathway to Mental and Physical Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC10018061/pdf/10.1177_17456916221094856.pdf)
-- [Six Ways to Incorporate Awe Into Your Daily Life](https://greatergood.berkeley.edu/article/item/six_ways_to_incorporate_awe_into_your_daily_life)
+- [Finding Awe Amid Everyday Splendor][2]
+- [How Emotions are Made][3]
+- [The Power of Everyday Awe][4]
+- [Awe as a Pathway to Mental and Physical Health][5]
+- [Six Ways to Incorporate Awe Into Your Daily Life][6]
+
+[1]:	https://drive.google.com/file/d/13Rp4nSgfWZ__tFs-aK94Vvl-caO9V4jS/view?usp=sharing
+[2]:	https://www.noemamag.com/finding-awe-amid-everday-splendor/
+[3]:	https://lisafeldmanbarrett.com/books/how-emotions-are-made/
+[4]:	https://hbr.org/2023/01/the-power-of-everyday-awe
+[5]:	https://pmc.ncbi.nlm.nih.gov/articles/PMC10018061/pdf/10.1177_17456916221094856.pdf
+[6]:	https://greatergood.berkeley.edu/article/item/six_ways_to_incorporate_awe_into_your_daily_life

@@ -17,9 +17,9 @@ olink: "/words-make-worlds" # Added by Claude Code - 2026-12-21
 selected: 1
 ---
 
-I talk a lot in this here newsletter about leading teams and organizations, but today I want to step into a different conversation—one about leadership in uncertain times—and explore what is being asked of us as old worlds fall away and new ones emerge.
+I write a lot about leading teams and organizations, but recently I’ve been interested in a different conversation—one about leadership in uncertain times—and what is being asked of us as old worlds fall away and new ones emerge.
 
-![A tapestry of lights. Photographed at the San Francisco botanical gardens.](wmw/botanical-lights.jpg)
+![A tapestry of lights. Photographed at the San Francisco botanical gardens.][image-1]
 A tapestry of lights at the San Francisco botanical gardens.
 {: .caption}
 
@@ -42,7 +42,7 @@ On the one hand, this is pretty terrifying. On the other, quite liberating! Sure
 
 Collectively we are billions of minds and hearts, trillions of eyes and hands, each one of us holding a unique view of the world from our specific location within it. Each of these views, due to the nature of being human, are incomplete, including the views of “leaders”. And if all our views are incomplete, all our visions are too.
 
-Silicon Valley and Washington DC are busy trying to revive the 19th century’s [“Great Man” theory](https://en.wikipedia.org/wiki/Great_man_theory), doing their best to convince us that if we just let them do what they want, the future will be bright. There is nothing special about the visions these people hold (many of which I find anemic and daringly uncreative), but they’d like you to think otherwise.
+Silicon Valley and Washington DC are busy trying to revive the 19th century’s [“Great Man” theory][1], doing their best to convince us that if we just let them do what they want, the future will be bright. There is nothing special about the visions these people hold (many of which I find anemic and daringly uncreative), but they’d like you to think otherwise.
 
 Leadership is about making the future, but that future doesn’t belong to just a handful of people. Leadership is a birthright, something that is latent in all of us, and now is the time to claim it for ourselves. To recognize the profoundly personal ways the future beckons and the collective dimension in which emerging futures are enacted.  
 
@@ -93,20 +93,16 @@ Our individual ways of knowing are also alive in the group. The collective purpo
 
 This requires that we stay profoundly attuned to ourselves while also tending to the collective. We do not need to look outside ourselves for a leader because it lives within each and every one of us. We can listen for the resonance between our heart and the common purpose, and work together in fractals of connection and belonging to steward a more just and meaningful world.
 
-Leadership is so much more than we’ve understood it to be. It is not something that can be claimed by an individual for purposes of power and control, but something that lives in the collective that can amplified by each of us in our own unique ways.
+Leadership is so much more than we’ve understood it to be. It is not something that can be claimed by an individual for purposes of power and control, but something that lives in the collective that can be amplified by each of us in our own unique ways.
 
-Stay connected to your heart, and do not give your power away. You are the leader you have been waiting for.  
+Stay connected to your heart, and do not give your power away. You matter. Your life and history and ways of seeing and being in the world matter. Do not abandon yourself, do not dim your light. 
 
----
-
-I usually like to end these musings with something actionable, something you can take into the world and put into practice. But today, as I sit here making final edits, I don’t know what exercises or practices I could offer you.
-
-What I do know, what feels most important, is to remind you that you matter. Your life and history and ways of seeing and being in the world matter. Do not abandon yourself, do not dim your light. Listen quietly to what is calling, and with gentle devotion bring that into the world.
-
-With much love,
-
-Andi  
+Listen quietly to what is calling, and with gentle devotion bring that into the world.
 
 ---
 
 [^1]:	This isn’t entirely true. There are people out there, especially those with a lot of power and money, who have strong ideas about exactly what to do, ideas that generally converge on some kind of highly concentrated authority and control over most of humanity, and they would prefer you don’t have ideas of your own. Needless to say, I don’t think they have much of a clue either.
+
+[1]:	https://en.wikipedia.org/wiki/Great_man_theory
+
+[image-1]:	wmw/botanical-lights.jpg
