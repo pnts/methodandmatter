@@ -26,4 +26,4 @@ source/email_preview.html
 build/
 
 # Ulysses keeps its own settings in these; not part of the site — Added by Claude Code - 2026-12-24
-.Ulysses-Group.plist
+.Ulysses-*.plist
