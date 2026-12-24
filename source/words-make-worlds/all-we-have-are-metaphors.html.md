@@ -20,11 +20,11 @@ Chanda Prescod-Weinstein holds the same idea in her book, “[The Edge of Spacet
 
 I pay attention when multiple scientists are telling me that metaphors are how this all works. And what I am taking from Levin’s piece is the invitation to get _specific_ about our metaphors and approach this work with humility. 
 
-I mean, look, I find this cascade of metaphors very useful as a way of thinking about agentic categorization. Living things are not _just_ this, but they have aspects of this, and so machine-like metaphors are useful for understanding certain facets of life. 
+I mean, look, this cascade of metaphors is a useful way to think about agentic categorization. Living things are not _just_ this, but they have aspects of this, and so machine-like metaphors are useful for understanding certain facets of life. 
 
 ![Cascade of agentic behavior](/images/wmw/agentic-categories.png)
 
-I find this all pretty energizing. Hell yes, let’s embrace how little we know and bring humility and wonder to our attempts at understanding. How amazing that our bodies and brains work this way, so woven into the world that our concepts are built from our experience and vice versa. George Lakoff and Mark Johnson wrote an [entire book](https://press.uchicago.edu/ucp/books/book/chicago/M/bo3637992.html) on the topic and make a similar claim—our conceptual system is metaphorical, “if we are right in suggesting that our conceptual system is largely metaphorical, then the way we think, what we experience, and what we do every day is very much a matter of metaphor.”
+I am energized by this! Hell yes, let’s embrace how little we know and bring humility and wonder to our attempts at understanding. How amazing that our bodies and brains work this way, so woven into the world that our concepts are built from our experience and vice versa. George Lakoff and Mark Johnson wrote an [entire book](https://press.uchicago.edu/ucp/books/book/chicago/M/bo3637992.html) on the topic and make a similar claim—our conceptual system is metaphorical, “if we are right in suggesting that our conceptual system is largely metaphorical, then the way we think, what we experience, and what we do every day is very much a matter of metaphor.”
 
 So yeah, I’m on board. Living things are not machines, also they totally are. 
 
