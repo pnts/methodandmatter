@@ -666,8 +666,24 @@ input[type=submit] {
   }
   /* Updated by Claude Code - 2026-12-22: on desktop, image left with space before the text; image and text start level with the col-1 heading */
   @include breakpoint(large) {
+    /* Updated by Claude Code - 2026-12-28: cover in its own column so the text never wraps under it (was a float) */
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 2.5rem;
+    align-content: start;
+    > a {
+      grid-row: 1 / span 3;
+    }
+    p {
+      grid-column: 2;
+    }
+    // margins don't collapse in a grid, so keep the usual space between paragraphs
+    p + p {
+      margin-top: 0;
+    }
     img {
-      margin: 1.25rem 2.5rem 1rem 0;
+      float: none;
+      margin: 1.25rem 0 1rem 0;
     }
     p:first-of-type {
       margin-top: 0.75rem;
