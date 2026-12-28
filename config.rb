@@ -15,9 +15,6 @@ page '/*.xml', layout: false
 page '/*.json', layout: false
 page '/*.txt', layout: false
 
-# Added by Claude Code - 2026-12-22: the email preview script's output stays local, never published
-ignore 'email_preview.html'
-
 
 # Redirects are now handled by Netlify's _redirects file
 
@@ -159,6 +156,9 @@ end
 # https://middlemanapp.com/advanced/configuration/#environment-specific-settings
 
 configure :build do
+   # Updated by Claude Code - 2026-12-28: the email preview stays out of the published site,
+   # but the dev server can still show it (moved here from the top of the file)
+   ignore 'email_preview.html'
    activate :minify_css
    activate :minify_javascript
 end

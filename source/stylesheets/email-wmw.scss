@@ -37,7 +37,7 @@ body {
 h1 {
   font-family: $font-serif;
   padding-top: 30px !important;
-  padding-bottom: 0 !important;
+  padding-bottom: 28px !important; // Updated by Claude Code - 2026-12-28: more space before the first paragraph (was 0)
   margin-bottom: 0 !important;
 }
 
@@ -75,7 +75,8 @@ img {
 // ─── Container ──────────────────────────────────────────────────────────────
 
 .email-container {
-  width: 600px;
+  // Updated by Claude Code - 2026-12-28: full width on narrow screens, up to 600px (was a fixed 600px)
+  width: 100%;
   max-width: 600px;
 }
 
@@ -327,6 +328,106 @@ p.center {
   a {
     color: $link;
     text-decoration: underline;
+  }
+}
+
+// ─── Reading, quote, photo ──────────────────────────────────────────────────
+// Added by Claude Code - 2026-12-28: email versions of the blog's reading, quote, and photo posts
+
+.reading-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    font-family: $font;
+    margin: 0;
+    padding: 0 0 22px;
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+  }
+}
+
+.reading-source {
+  display: block;
+  font-family: $font;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  color: $text-muted;
+}
+
+.reading-title {
+  font-size: 18px;
+  line-height: 1.45;
+  color: $link;
+  text-decoration: underline;
+}
+
+.reading-note {
+  display: block;
+  margin-top: 6px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: $text-meta;
+}
+
+// Quote and photo have no label; a rule above sets each apart
+.quote-post,
+.photo-post {
+  border-top: 1px solid $border;
+  padding-top: 28px;
+}
+
+.quote-post {
+  blockquote {
+    margin: 0;
+    padding: 0;
+    border-left: none;
+
+    p {
+      font-family: $font-serif;
+      font-size: 18px;
+      font-style: italic;
+      line-height: 1.5;
+      color: $text-secondary;
+      margin: 0 0 16px;
+    }
+  }
+
+  // Short quotes are set larger, like the blog (see quote_short? in preview_email.rb)
+  &.quote-post--short blockquote p {
+    font-size: 22px;
+    line-height: 1.45;
+  }
+
+  // attribution line
+  blockquote + p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: $text-meta;
+    margin: 0;
+  }
+}
+
+.photo-post {
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: none;
+    margin: 0;
+  }
+
+  // caption
+  p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: $text-meta;
+    margin: 12px 0 0;
   }
 }
 

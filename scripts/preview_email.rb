@@ -143,18 +143,85 @@ def previous_issue_date(current_filepath, all_article_files)
   candidates.max
 end
 
-def notes_since(cutoff_date)
+# ─── Blog posts since last issue, by type ────────────────────────────────────
+# Updated by Claude Code - 2026-12-28: posts are sorted by kind for the email —
+# notes (linked titles), reading (in full, combined), one quote, one photo.
+
+def posts_since(cutoff_date)
   return [] unless cutoff_date
 
-  # Updated by Claude Code - 2026-12-22: every blog entry without an issue number counts (notes and, later, other post types)
   Dir.glob(File.join(ARTICLES_DIR, '*.html.md')).filter_map do |f|
-    data, _ = parse_frontmatter(File.read(f))
+    data, body = parse_frontmatter(File.read(f))
     next if data['issue']
     next if data['published'] == false
-    note_date = parse_date(data['date'])
-    next unless note_date && note_date > cutoff_date
-    { title: data['title'], url: web_url_for_note(f), date: note_date }
-  end.sort_by { |n| n[:date] }
+    post_date = parse_date(data['date'])
+    next unless post_date && post_date > cutoff_date
+    {
+      kind:  (data['kind'] || 'note').to_s,
+      title: data['title'],
+      url:   web_url_for_note(f),
+      date:  post_date,
+      body:  body,
+      email: data['email'] == true,
+      size:  data['size'].to_s
+    }
+  end.sort_by { |p| p[:date] }
+end
+
+# One post for the quote or photo slot: a post marked `email: true` wins, else the most recent
+def pick_one(posts)
+  flagged = posts.select { |p| p[:email] }
+  (flagged.empty? ? posts : flagged).max_by { |p| p[:date] }
+end
+
+# Added by Claude Code - 2026-12-28: same rule as the blog's quote_size_class in config.rb —
+# `size: short` / `size: regular` decides, otherwise under 200 characters counts as short
+def quote_short?(post, html)
+  return true  if post[:size] == 'short'
+  return false if post[:size] == 'regular'
+  html[%r{<blockquote>(.*?)</blockquote>}m, 1].to_s.gsub(/<[^>]+>/, '').strip.length < 200
+end
+
+def render_post(post, send_mode:)
+  html = markdown_to_html(post[:body])
+  html = post_process_html(html)
+  rewrite_image_srcs(html, send_mode: send_mode)
+end
+
+# All reading posts become one list, newest first. Like the blog, each link gets its
+# site's name above it, and any words after the link become the note beneath it.
+def reading_list_html(posts, send_mode:)
+  require 'nokogiri'
+  items = posts.sort_by { |p| p[:date] }.reverse.flat_map do |post|
+    Nokogiri::HTML::DocumentFragment.parse(render_post(post, send_mode: send_mode)).xpath('./ul/li').to_a
+  end
+  return nil if items.empty?
+
+  doc  = Nokogiri::HTML::DocumentFragment.parse('<ul class="reading-list"></ul>')
+  list = doc.at_css('ul')
+  items.each do |li|
+    link = li.element_children.first
+    if link && link.name == 'a' && li.children.take_while { |n| n != link }.all? { |n| n.text? && n.text.strip.empty? }
+      link['class'] = 'reading-title'
+      host = (URI.parse(link['href'].to_s).host rescue nil).to_s.sub(/\Awww\./, '')
+      rest = link.xpath('following-sibling::node()')
+      unless rest.text.strip.empty?
+        note = Nokogiri::XML::Node.new('span', doc)
+        note['class'] = 'reading-note'
+        rest.each { |n| note.add_child(n) }
+        note.children.first.content = note.children.first.content.lstrip if note.children.first&.text?
+        link.add_next_sibling(note)
+      end
+      unless host.empty?
+        label = Nokogiri::XML::Node.new('span', doc)
+        label['class'] = 'reading-source'
+        label.content = host
+        link.add_previous_sibling(label)
+      end
+    end
+    list.add_child(li)
+  end
+  doc.to_html
 end
 
 # ─── Build ───────────────────────────────────────────────────────────────────
@@ -177,8 +244,17 @@ def build_email(filepath, all_article_files, send_mode: false)
     d, _ = parse_frontmatter(File.read(f))
     d['issue'] && d['published'] != false
   }
-  prev_date    = previous_issue_date(filepath, all_article_files + moved_issue_files)
-  recent_notes = notes_since(prev_date)
+  prev_date = previous_issue_date(filepath, all_article_files + moved_issue_files)
+
+  # Updated by Claude Code - 2026-12-28: sections by post type
+  posts        = posts_since(prev_date)
+  notes        = posts.select { |p| p[:kind] == 'note' && p[:title] }
+  reading_html = reading_list_html(posts.select { |p| p[:kind] == 'reading' }, send_mode: send_mode)
+  quote_post   = pick_one(posts.select { |p| p[:kind] == 'quote' })
+  photo_post   = pick_one(posts.select { |p| p[:kind] == 'image' })
+  quote_html   = quote_post && render_post(quote_post, send_mode: send_mode)
+  quote_class  = quote_html && quote_short?(quote_post, quote_html) ? 'quote-post quote-post--short' : 'quote-post'
+  photo_html   = photo_post && render_post(photo_post, send_mode: send_mode)
 
   circle_image_url = send_mode \
     ? "#{BASE_URL}/images/wmw/wmw-circle-transparent.png" \

@@ -81,14 +81,16 @@
               </table>
               <!-- END CONTENT SECTION -->
 
-              <!-- RECENT NOTES SECTION -->
-              <% if recent_notes && !recent_notes.empty? %>
+              <!-- Updated by Claude Code - 2026-12-28: blog posts since the last issue, by type. Each section shows only when it has something. -->
+
+              <!-- NOTES SECTION -->
+              <% if notes.any? %>
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
                 <tr>
                   <td class="notes-section">
-                    <p class="notes-label">Recent Notes</p>
+                    <p class="notes-label">Notes</p>
                     <ul class="notes-list">
-                      <% recent_notes.each do |note| %>
+                      <% notes.each do |note| %>
                       <li><a href="<%= note[:url] %>"><%= note[:title] %></a></li>
                       <% end %>
                     </ul>
@@ -96,7 +98,44 @@
                 </tr>
               </table>
               <% end %>
-              <!-- END RECENT NOTES SECTION -->
+              <!-- END NOTES SECTION -->
+
+              <!-- READING SECTION -->
+              <% if reading_html %>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td class="notes-section">
+                    <p class="notes-label">Reading</p>
+                    <%= reading_html %>
+                  </td>
+                </tr>
+              </table>
+              <% end %>
+              <!-- END READING SECTION -->
+
+              <!-- QUOTE SECTION (no label) -->
+              <% if quote_html %>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td class="notes-section">
+                    <div class="<%= quote_class %>"><%= quote_html %></div>
+                  </td>
+                </tr>
+              </table>
+              <% end %>
+              <!-- END QUOTE SECTION -->
+
+              <!-- PHOTO SECTION (no label) -->
+              <% if photo_html %>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tr>
+                  <td class="notes-section">
+                    <div class="photo-post"><%= photo_html %></div>
+                  </td>
+                </tr>
+              </table>
+              <% end %>
+              <!-- END PHOTO SECTION -->
 
               <!-- FOOTER SECTION -->
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" class="footer-section">
