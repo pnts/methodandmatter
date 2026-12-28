@@ -27,10 +27,6 @@ a {
   }
 }
 
-.no-border {
-  border-bottom: none;
-}
-
 header,
 main {
   max-width: 1600px;
@@ -129,11 +125,9 @@ hr {
 .team-coaching .teams a,
 .about .about a,
 .writing .writing a,
-.research .research a,
-.newsletters .newsletter a,
 /* Updated by Claude Code - 2026-12-19: removed .courses selectors (courses no longer in top nav) */
-.words-make-worlds .blog a,
- {
+/* Updated by Claude Code - 2026-12-28: removed .research and .newsletters (not in the menu) and a stray trailing comma */
+.words-make-worlds .blog a {
   text-decoration-color: $link-accent-color;
 }
 
@@ -166,20 +160,7 @@ hr {
 }
 
 /* Updated by Claude Code - 2026-12-19: removed unused .coaching .hero (Offerings page retired) */
-.index .hero {
-  h1 {
-    font-size: 4rem;
-    line-height: 6rem;
-  }
-  @include breakpoint(large) {
-    h1 {
-      font-size: 6rem;
-      line-height: 8rem;
-      max-width: 30rem;
-    }
-  }
-}
-
+/* Updated by Claude Code - 2026-12-28: removed an earlier .index .hero block that this one fully overrode */
 .index .hero {
   h1 {
     font-size: 3rem;
@@ -261,14 +242,6 @@ hr {
     }
       //margin: 2rem auto;
     }
-  }
-}
-
-.explainer {
-  @include breakpoint(large) {
-    margin-right: 4rem;
-    margin-bottom: 2rem;
-    max-width: 90%;
   }
 }
 
@@ -566,20 +539,6 @@ input[type=submit] {
 //////
 //////
 
-
-.fixed-width-20 {
-  width: 20rem;
-  margin-top: 3rem;
-  margin-left: auto;
-  margin-right: auto;
-  display: block;
-  @include breakpoint(medium) {
-    &.course {
-      margin-top: 1.5rem;
-      margin-left: 5rem;
-    }
-  }
-}
 
 .circle {
   border-radius: 50%;
@@ -1106,13 +1065,6 @@ ol {
   display: inline;
 }
 
-.sub-links {
-  p {
-    margin: 0;
-    padding-bottom: 1rem;
-  }
-}
-
 blockquote {
   margin: 0;
   margin-bottom: 2rem;
@@ -1315,7 +1267,6 @@ p.teacher {
 //////
 
 
-
 .words-make-worlds article {
   margin-bottom: 3rem;
   h4 {
@@ -1356,7 +1307,6 @@ p.teacher {
 .words-make-worlds .notes  {
   //background: #FCFCFC;
 }
-
 
 
 .words-make-worlds .notes {
@@ -1734,7 +1684,6 @@ p.teacher {
 
 
 
-
 //////
 //////
 ////// Essays
@@ -1916,7 +1865,6 @@ article .footnotes ol {
 }
 
 
-
 //////
 //////
 ////// Announcement bar styling
@@ -2027,11 +1975,6 @@ input#bd-email {
   background-color: $warm-highlight;
 }
 
-.leader-as-coach_assessment .full-width {
-  margin-left: auto;
-  margin-right: auto;
-}
-
 
 .blockquote-right {
   display: block;
@@ -2138,15 +2081,6 @@ input#bd-email {
     margin-bottom: 2rem;
   }
 
-  .essays-list .essay-header {
-    flex-direction: column;
-    gap: 0.5rem;
-
-    .category-label {
-      align-self: flex-start;
-      margin-top: 0;
-    }
-  }
 }
 
 
