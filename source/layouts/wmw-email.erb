@@ -118,7 +118,8 @@
               <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
                 <tr>
                   <td class="notes-section">
-                    <div class="<%= quote_class %>"><%= quote_html %></div>
+                    <%# Updated by Claude Code - 2026-12-29: # links to the quote's own post, like the blog listing %>
+                    <div class="<%= quote_class %>"><%= quote_html %><p class="post-permalink"><a href="<%= quote_url %>" aria-label="Permalink">#</a></p></div>
                   </td>
                 </tr>
               </table>

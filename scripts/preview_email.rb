@@ -188,6 +188,20 @@ def render_post(post, send_mode:)
   rewrite_image_srcs(html, send_mode: send_mode)
 end
 
+# Added by Claude Code - 2026-12-29: each image in a post links to that post on the site
+def link_images(html, url)
+  require 'nokogiri'
+  doc = Nokogiri::HTML::DocumentFragment.parse(html)
+  doc.css('img').each do |img|
+    next if img.parent && img.parent.name == 'a'
+    link = Nokogiri::XML::Node.new('a', doc)
+    link['href'] = url
+    img.add_next_sibling(link)
+    link.add_child(img)
+  end
+  doc.to_html
+end
+
 # All reading posts become one list, newest first. Like the blog, each link gets its
 # site's name above it, and any words after the link become the note beneath it.
 def reading_list_html(posts, send_mode:)
@@ -255,6 +269,10 @@ def build_email(filepath, all_article_files, send_mode: false)
   quote_html   = quote_post && render_post(quote_post, send_mode: send_mode)
   quote_class  = quote_html && quote_short?(quote_post, quote_html) ? 'quote-post quote-post--short' : 'quote-post'
   photo_html   = photo_post && render_post(photo_post, send_mode: send_mode)
+  # Updated by Claude Code - 2026-12-29: the quote and photo link to their own posts on the site
+  quote_url    = quote_post && quote_post[:url]
+  photo_url    = photo_post && photo_post[:url]
+  photo_html   = photo_html && link_images(photo_html, photo_url)
 
   circle_image_url = send_mode \
     ? "#{BASE_URL}/images/wmw/wmw-circle-transparent.png" \

@@ -18,7 +18,10 @@
       <article class="post-<%= current_page.data.kind || 'note' %><%= quote_size_class(current_page, post_html) %>">
         <%= post_html %>
       </article>
+      <%# Updated by Claude Code - 2026-12-29: reading posts skip the date; their title already names the week %>
+      <% unless current_page.data.kind.to_s == 'reading' %>
       <p class="post-date"><%= current_page.data.date %></p>
+      <% end %>
 
       <div class="post-bio">
       <hr />

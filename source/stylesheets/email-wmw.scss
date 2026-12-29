@@ -363,8 +363,10 @@ p.center {
 .reading-title {
   font-size: 18px;
   line-height: 1.45;
-  color: $link;
+  // Updated by Claude Code - 2026-12-29: dark title with a light gray underline, like the blog
+  color: $text;
   text-decoration: underline;
+  text-decoration-color: $text-subtle;
 }
 
 .reading-note {
@@ -428,6 +430,24 @@ p.center {
     line-height: 1.5;
     color: $text-meta;
     margin: 12px 0 0;
+  }
+
+  // Added by Claude Code - 2026-12-29: the photo links to its post; no underline or border around it
+  a {
+    text-decoration: none;
+    border: none;
+  }
+}
+
+// Added by Claude Code - 2026-12-29: the quote's # permalink, pink like the blog's
+.quote-post p.post-permalink {
+  margin: 12px 0 0;
+  font-size: 18px;
+  line-height: 1;
+
+  a {
+    color: $link;
+    text-decoration: none;
   }
 }
 

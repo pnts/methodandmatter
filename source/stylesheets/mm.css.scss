@@ -1498,7 +1498,8 @@ p.teacher {
     }
     .reading-source {
       display: block;
-      font-size: $font-size-small;
+      /* Updated by Claude Code - 2026-12-29: smaller, to match the email's reading source */
+      font-size: $font-size-x-small;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       line-height: 1.6rem;
@@ -1507,6 +1508,8 @@ p.teacher {
     li > a:first-of-type {
       font-size: $font-size-quote;
       line-height: 1.45;
+      /* Updated by Claude Code - 2026-12-29: light gray underline, less pink in the list */
+      text-decoration-color: $light-gray;
     }
     .reading-note {
       display: block;
