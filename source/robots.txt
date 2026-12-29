@@ -1,5 +1,5 @@
 # Updated by Claude Code - 2026-09-29
-# All crawlers (including AI crawlers) are welcome, except on a few utility/private pages.
+# All crawlers (including AI search crawlers) are welcome, except on a few utility/private pages.
 User-agent: *
 Disallow: /confirmed/
 Disallow: /subscribing/
@@ -7,5 +7,17 @@ Disallow: /welcome/
 Disallow: /welcome-to-coaching/
 Disallow: /logistics/
 Disallow: /quotes/
+
+# Updated by Claude Code - 2026-12-29: no AI training. These names are for training only;
+# search and on-request fetchers (Googlebot, Applebot, OAI-SearchBot, ChatGPT-User,
+# Claude-SearchBot, Claude-User, PerplexityBot) follow the rules above.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+Disallow: /
 
 Sitemap: https://methodandmatter.com/sitemap.xml
